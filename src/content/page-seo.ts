@@ -141,14 +141,14 @@ const AI_CONSULTING: LocalePair = {
 
 const AI_SEO: LocalePair = {
   zh: {
-    title: "AI 搜尋能見度診斷與 GEO／AEO 追蹤｜InnovateXP",
+    title: "GEO 優化與生成式引擎優化｜香港 AI 能見度診斷｜InnovateXP",
     description:
-      `香港中小企 AI 搜尋能見度診斷：${hkd(V.diagnosis)} 測試 20 條買家問題、比較最多 5 個競爭對手。按月追蹤提及、引用同詢盤；月費 ${hkd(V.monitorMonthly)} 起，訂 3 個月或以上享 20% 折扣。`,
+      `客戶問 ChatGPT 推薦邊間公司，你冇出現？香港 GEO／生成式引擎優化診斷 ${hkd(V.diagnosis)}：20 條買家問題檢查提及同引用來源，比較 5 個對手；月費追蹤 ${hkd(V.monitorMonthly)} 起。`,
   },
   en: {
-    title: "AI Visibility Diagnosis & GEO/AEO for HK SMEs | InnovateXP",
+    title: "Generative Engine Optimization (GEO) & AEO | Hong Kong | InnovateXP",
     description:
-      `${hkd(V.diagnosis)} AI visibility diagnosis tests 20 buyer questions and up to 5 competitors. Track mentions, citations and enquiries from ${hkd(V.monitorMonthly)}/month; 20% off plans of 3 months or more.`,
+      `${hkd(V.diagnosis)} GEO and AI visibility diagnosis for Hong Kong SMEs: test 20 buyer questions, compare up to 5 competitors, then track mentions and citations from ${hkd(V.monitorMonthly)}/month.`,
   },
 };
 
