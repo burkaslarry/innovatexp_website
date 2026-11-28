@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildStructuredData } from "@/app/components/StructuredData";
-import { AUTHOR, authorSameAs } from "@/lib/author";
+import { AUTHOR, authorSameAs, organizationSameAs } from "@/lib/author";
 import { LOCALES, type AppLocale } from "@/lib/i18n-routing";
 import { getSiteUrl } from "@/lib/site-url";
 import { buildLocalizedSitemap, STATIC_LOCALIZED_PATHS } from "@/lib/site-routes";
@@ -42,9 +42,10 @@ function hasType(node: SchemaNode, type: string): boolean {
 test("company and founder identities remain distinct while local business facts are retained", () => {
   const organization = getOrganizationSchema();
   const person = getPersonSchema();
-  assert.deepEqual(authorSameAs(), [AUTHOR.linkedInPersonal]);
-  assert.deepEqual(organization.sameAs, [AUTHOR.linkedInCompany]);
-  assert.deepEqual(person.sameAs, [AUTHOR.linkedInPersonal]);
+  assert.deepEqual(authorSameAs(), [AUTHOR.linkedInPersonal, AUTHOR.instagram, AUTHOR.threads]);
+  assert.deepEqual(organization.sameAs, organizationSameAs());
+  assert.deepEqual(organization.sameAs, [AUTHOR.linkedInCompany, AUTHOR.instagram, AUTHOR.threads]);
+  assert.deepEqual(person.sameAs, [AUTHOR.linkedInPersonal, AUTHOR.instagram, AUTHOR.threads]);
   assert.equal(organization.founder["@id"], person["@id"]);
   assert.equal(person.worksFor["@id"], organization["@id"]);
   assert.equal(AUTHOR.yearsExperience, 14);

@@ -1,5 +1,5 @@
 /* F04: Shared schema builders - Reusable Organization/Product helpers consumed by JSON-LD and tooling. */
-import { AUTHOR, authorSameAs } from "@/lib/author";
+import { AUTHOR, authorSameAs, organizationSameAs } from "@/lib/author";
 import { PRICING } from "@/content/pricing";
 import { getSiteUrl } from "@/lib/site-url";
 
@@ -94,11 +94,14 @@ export function getOrganizationSchema() {
       availableLanguage: ["zh-HK", "en"],
     },
     founder: { "@id": `${siteUrl}/#founder` },
-    sameAs: [AUTHOR.linkedInCompany],
+    sameAs: organizationSameAs(),
     knowsAbout: [
       "Business Workflow Diagnosis",
       "業務聽診",
       "Hong Kong SME workflow",
+      "Hong Kong AI consultant",
+      "Generative Engine Optimization",
+      "Answer Engine Optimization",
       "EventXP",
       "SmartSales CRM",
     ],

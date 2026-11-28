@@ -253,6 +253,31 @@ export default async function AiSeoUpdatePackagePage({
           question: "3 個月網站改善會包括咩？",
           answer: "第 1 個月做基準同核心頁，第 2 個月按買家問題補方法、價錢範圍同證據，第 3 個月用相同問題重查並交改動紀錄。工作量按監察或增長月費方案確認；訂 3 個月或以上享 20% 折扣。",
         },
+        {
+          question: "中小企需要做 GEO 優化嗎？",
+          answer:
+            "睇你有冇被 AI 答案提及。先問一個實際問題：客戶用 ChatGPT 問「香港邊間公司幫手做 X」，答案有冇你？如果冇，或者提到你但引用咗過時資料，就值得做一次基準診斷。唔一定要即刻買月費——先做 20 條問題嘅基準，睇清差距先決定。",
+        },
+        {
+          question: "邊啲行業最需要做 GEO 優化？",
+          answer:
+            "最需要嘅係「客戶會先問 AI 再比較」嘅行業：B2B 專業服務、顧問、活動同會員營運、培訓機構、財務同會計服務。共通點係客人決策前會問「邊間好」「點揀」「幾錢」，而 AI 答案直接影響佢見你邊幾個品牌。",
+        },
+        {
+          question: "GEO 優化幾錢？應該點揀香港嘅 GEO 公司？",
+          answer:
+            "我哋定價公開：診斷 HKD 2,800、月費 HKD 1,800 起或一次性全站重整 HKD 12,000 起。揀任何一間都用同一套標準：有冇用固定問題集重查（而唔係每次換問題）、有冇分開記「提及」同「引用」、有冇公開定價同排除條款。宣稱保證被 AI 提及嘅，通常比講清界限嘅更值得懷疑。",
+        },
+        {
+          question: "點樣令 ChatGPT 推薦我公司？",
+          answer:
+            "三件事最實際：一，每頁第一段用四十至六十字講清你做咩、幫邊個、有咩已核實結果；二，全站公司名同服務描述寫法一致，唔好一頁叫「AI 顧問」另一頁叫「系統供應商」；三，喺商會、媒體、目錄出現同一個名同描述。AI 多數引用講得最清楚、最一致嘅來源，而唔係最多字嘅。",
+        },
+        {
+          question: "GEO 優化幾耐先見到效果？",
+          answer:
+            "通常兩至三個月先觀察到引用有冇變化。期間要用同一組問題重查並記錄，唔好每日改口。月報只報三個睇得到、可以前後對照嘅數字：提及比例、引用數量、網站詢盤。",
+        },
       ]
     : [
         {
@@ -289,6 +314,31 @@ export default async function AiSeoUpdatePackagePage({
           question: "What is included in a 3-month website improvement cycle?",
           answer: "Month 1 establishes a baseline and fixes core pages; month 2 adds buyer-question answers, methods, price ranges and evidence; month 3 repeats the checks and delivers a change log. The workload follows the chosen Monitoring or Growth plan, with 20% off plans of 3 months or more.",
         },
+        {
+          question: "Do Hong Kong SMEs need GEO optimisation?",
+          answer:
+            "It depends on whether AI answers mention you. Ask one practical question: when a buyer asks ChatGPT which Hong Kong company handles X, does your name appear? If it does not, or it cites outdated facts, a baseline diagnosis is worth it. You do not have to start a retainer — run the 20-question baseline first and decide from the gaps.",
+        },
+        {
+          question: "Which industries need GEO most?",
+          answer:
+            "Those where buyers ask AI before comparing: B2B professional services, consulting, events and membership operations, training providers, and accounting or finance services. The pattern is that buyers ask 'which one', 'how to choose' and 'how much', and the AI answer shapes which brands they even see.",
+        },
+        {
+          question: "What does GEO cost, and how should I choose a provider in Hong Kong?",
+          answer:
+            "Our pricing is public: diagnosis HKD 2,800, monthly from HKD 1,800, or a one-off full-site rebuild from HKD 12,000. Test any provider the same way: do they recheck a fixed question set rather than changing questions each time, do they record mentions and citations separately, and do they publish prices and exclusions? A guaranteed-mention promise is usually worth less than a provider that states its limits.",
+        },
+        {
+          question: "How do I get ChatGPT to recommend my company?",
+          answer:
+            "Three things matter most: a 40–60 word opening on every page saying what you do, who you help and which result is verified; one consistent company name and service line across the site; and the same name and description in chambers, press and directories. AI answers tend to cite the clearest, most consistent source, not the longest one.",
+        },
+        {
+          question: "How long does GEO take to show results?",
+          answer:
+            "Usually two to three months before you can observe a change in citations. Recheck the same question set and record results meanwhile rather than rewriting daily. The monthly report tracks three visible numbers: mention share, citation count, and website enquiries.",
+        },
       ];
 
   faqs.push(
@@ -311,6 +361,17 @@ export default async function AiSeoUpdatePackagePage({
         <p className="mt-3 text-sm text-[#51483d]">{c.fit}</p>
         <p className="mt-1 text-sm text-[#6f5436]">{c.unfit}</p>
         <p className="mt-4 text-sm font-medium text-[#6f5436]">{c.updated}</p>
+      </section>
+
+      <section className="mb-10 border-t border-[#c8bba9] pt-8">
+        <h2 className="text-2xl">
+          {zh ? "GEO 優化、生成式引擎優化同 AEO 有咩分別？" : "How do GEO, generative engine optimization and AEO differ?"}
+        </h2>
+        <p className="mt-4 max-w-3xl leading-8" data-geo-answer>
+          {zh
+            ? "SEO 爭傳統搜尋排名；GEO（生成式引擎優化）爭 AI 答案入面嘅引用同推薦；AEO（Answer Engine Optimization）係把頁面寫成可以直接摘錄嘅答案。三者疊加，唔係二揀一。GEO 優化實際做嘅係：每頁開頭直接答、用問句小題、頁尾 FAQ 配 FAQPage、公司名同服務描述全站一致，同埋喺商會、媒體、目錄有正確名稱。"
+            : "SEO competes for ranked links; GEO (generative engine optimization) competes for a citation inside an AI answer; AEO (answer engine optimization) writes the page as an answer an extractor can lift. You stack them rather than choose. In practice GEO means a direct answer at the top of each page, question-shaped headings, an FAQ backed by FAQPage, one consistent company name and service line, and correct third-party mentions."}
+        </p>
       </section>
 
       <section className="mb-10 border-t border-[#c8bba9] pt-8">

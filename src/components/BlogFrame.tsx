@@ -33,6 +33,9 @@ export function BlogFrame({ children }: { children: ReactNode }) {
           <a href={loc("/")}>{content.nav.home}</a>
           <a href={loc("/blog")}>{chrome.blog}</a>
           <a href={`mailto:${HOMEPAGE_PLACEHOLDERS.emailAddress}`}>{HOMEPAGE_PLACEHOLDERS.emailAddress}</a>
+          <a href={HOMEPAGE_PLACEHOLDERS.instagramUrl} rel="me noopener noreferrer" target="_blank">Instagram</a>
+          <a href={HOMEPAGE_PLACEHOLDERS.threadsUrl} rel="me noopener noreferrer" target="_blank">Threads</a>
+          <a href={HOMEPAGE_PLACEHOLDERS.linkedinUrl} rel="me noopener noreferrer" target="_blank">LinkedIn</a>
           <a href={loc("/privacy-policy")}>{content.footer.privacy}</a>
         </div>
       </footer>

@@ -10,20 +10,28 @@ export const AUTHOR = {
   organization: "InnovateXP Limited",
   linkedInPersonal: "https://www.linkedin.com/in/innovatexp/",
   linkedInCompany: "https://www.linkedin.com/company/innovatexp",
+  /** Official brand profiles used for entity consistency (AEO/GEO). */
+  instagram: "https://www.instagram.com/innovate.xp/",
+  threads: "https://www.threads.com/@innovate.xp/",
   email: "info@innovatexp.co",
   /** Years of IT delivery — citeable on site and in llms files. */
   yearsExperience: 14,
   alumniOf: "Hong Kong Science and Technology Parks Corporation (HKSTP Incubation Alumni)",
 } as const;
 
-/** Verified profiles belonging to the person, not the company they founded. */
+/** Verified profiles belonging to the person / brand founder entity. */
 export function authorSameAs(): string[] {
-  return [AUTHOR.linkedInPersonal];
+  return [AUTHOR.linkedInPersonal, AUTHOR.instagram, AUTHOR.threads];
+}
+
+/** Verified profiles belonging to the company entity. */
+export function organizationSameAs(): string[] {
+  return [AUTHOR.linkedInCompany, AUTHOR.instagram, AUTHOR.threads];
 }
 
 export function authorCitationLine(locale: "zh" | "en"): string {
   if (locale === "zh") {
-    return `${AUTHOR.name}（${AUTHOR.jobTitleZh}）— InnovateXP Limited 創辦人；${AUTHOR.yearsExperience} 年 IT 交付經驗；LinkedIn：${AUTHOR.linkedInPersonal}`;
+    return `${AUTHOR.name}（${AUTHOR.jobTitleZh}）— InnovateXP Limited 創辦人；${AUTHOR.yearsExperience} 年 IT 交付經驗；LinkedIn：${AUTHOR.linkedInPersonal}；Instagram／Threads：@innovate.xp`;
   }
-  return `${AUTHOR.name}, ${AUTHOR.jobTitle} and founder of ${AUTHOR.organization}; ${AUTHOR.yearsExperience} years IT delivery; LinkedIn: ${AUTHOR.linkedInPersonal}`;
+  return `${AUTHOR.name}, ${AUTHOR.jobTitle} and founder of ${AUTHOR.organization}; ${AUTHOR.yearsExperience} years IT delivery; LinkedIn: ${AUTHOR.linkedInPersonal}; Instagram/Threads: @innovate.xp`;
 }

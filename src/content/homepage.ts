@@ -8,6 +8,8 @@ import landingDe from "@/messages/landing.de.json";
 export const HOMEPAGE_PLACEHOLDERS = {
   emailAddress: "info@innovatexp.co",
   linkedinUrl: "https://www.linkedin.com/in/innovatexp/",
+  instagramUrl: "https://www.instagram.com/innovate.xp/",
+  threadsUrl: "https://www.threads.com/@innovate.xp/",
 } as const;
 
 type SectionItem = {

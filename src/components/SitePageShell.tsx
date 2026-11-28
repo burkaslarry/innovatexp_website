@@ -53,6 +53,9 @@ export function SitePageShell({
         <div className="mx-auto flex max-w-6xl flex-wrap gap-4 px-5 text-sm text-[#51483d] md:px-10">
           <a href={loc("/")}>{content.nav.home}</a>
           <a href={`mailto:${HOMEPAGE_PLACEHOLDERS.emailAddress}`}>{HOMEPAGE_PLACEHOLDERS.emailAddress}</a>
+          <a href={HOMEPAGE_PLACEHOLDERS.instagramUrl} rel="me noopener noreferrer" target="_blank">Instagram</a>
+          <a href={HOMEPAGE_PLACEHOLDERS.threadsUrl} rel="me noopener noreferrer" target="_blank">Threads</a>
+          <a href={HOMEPAGE_PLACEHOLDERS.linkedinUrl} rel="me noopener noreferrer" target="_blank">LinkedIn</a>
           <a href={loc("/privacy-policy")}>{content.footer.privacy}</a>
           <a href={loc("/purchase-terms")}>{locale.startsWith("zh") ? "購買及退款條款" : "Purchase and refund terms"}</a>
         </div>
