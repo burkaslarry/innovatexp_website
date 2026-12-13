@@ -22,7 +22,7 @@ await context.route("**/*", async route => {
   }
   if (request.method() !== "GET" && request.method() !== "HEAD") {
     writes.push({ path: url.pathname, data: request.postDataJSON() });
-    if (url.pathname === "/api/calendar/book") return route.fulfill(bookingMode === "failure" ? { status: 409, json: { error: "Test slot unavailable" } } : { json: { saved: true, emailSuccess: true } });
+    if (url.pathname === "/api/calendar/book") return route.fulfill(bookingMode === "failure" ? { status: 409, json: { error: "Test slot unavailable" } } : { json: { saved: true } });
     return route.fulfill({ status: 503, json: { error: "Writes disabled during verification" } });
   }
   return route.continue();

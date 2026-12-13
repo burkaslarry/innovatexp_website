@@ -259,11 +259,7 @@ export default function QuotationWizard({
     URL.revokeObjectURL(url);
   }
 
-  /*
-   * Final submit: calendar + identity valid → /api/calendar/book.
-   * Email copy is always 「業務拜訪預約確認」from_name InnovateXP Limited; 留言 = slot summary + QA.
-   * Browser Web3Forms only when server email did not send (emailSuccess !== true).
-   */
+  /* Final submit: calendar + identity valid → /api/calendar/book. */
   async function submitFlowX() {
     if (fxBusy || bookingSuccess) return;
     setFxErr(null);
@@ -296,7 +292,7 @@ export default function QuotationWizard({
       const formattedQa = diagnosticText || formatDiagnosticAnswersOnly(path || "consulting", answers, t);
       const visitorName = (fxName.trim() || company).trim() || "-";
 
-      /* 1) Persist the slot and notify the team via the calendar API. */
+      /* Persist the slot via the calendar API. */
       const bookRes = await fetch("/api/calendar/book", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -314,7 +310,6 @@ export default function QuotationWizard({
       const bookData = (await bookRes.json().catch(() => ({}))) as {
         error?: string;
         saved?: boolean;
-        emailSuccess?: boolean;
       };
       if (!bookRes.ok) {
         setFxErr(bookData.error || t("wizard.flowx.book_fail"));

@@ -4,8 +4,6 @@ import { createEvents, type EventAttributes } from "ics";
 import { parseISO } from "date-fns";
 import { validBookingSlot, validTimezone, slotLabel, PROVIDER_TIMEZONE } from "@/lib/booking-slots";
 import { isValidLocale } from "@/lib/i18n-routing";
-import { sendFormNotification } from "@/lib/form-notification";
-import { buildBookingConfirmationWeb3Fields } from "@/lib/build-booking-web3forms-fields";
 import { insertCalendarBooking } from "@/lib/site-records";
 
 interface TimeSlot {
@@ -104,25 +102,6 @@ export async function POST(req: Request) {
       if (error) console.error("Error creating ICS:", error);
     });
 
-    let emailSuccess = false;
-    const web3Fields = buildBookingConfirmationWeb3Fields({
-      visitorName,
-      visitorEmail,
-      visitorPhone: typeof visitorPhone === "string" ? visitorPhone : "",
-      visitorCompany: typeof visitorCompany === "string" ? visitorCompany : "",
-      message: typeof message === "string" ? message : "",
-      slotStartIso: timeSlot.start,
-      slotEndIso: timeSlot.end, locale, timezone,
-    });
-
-    try {
-      const emailResult = saved.duplicate ? { success: true } : await sendFormNotification(web3Fields);
-      emailSuccess = emailResult.success;
-    } catch (emailError) {
-      console.error("Error sending booking email:", emailError);
-      emailSuccess = false;
-    }
-
     const whatsappMessage = saved.ok
       ? encodeURIComponent(
           `📅 新業務拜訪預約確認\n\n` +
@@ -140,7 +119,6 @@ export async function POST(req: Request) {
       {
         message: "預約成功！",
         saved: saved.ok,
-        emailSuccess,
         whatsappMessage,
       },
       { status: 201 },
