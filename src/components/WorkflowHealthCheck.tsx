@@ -127,7 +127,7 @@ const copy = {
       "You are most likely better served by workflow clarification first. You may not need custom software yet. Book 30 minutes and choose one workflow worth improving.",
     resultDetail:
       "If you have an internal owner and can provide basic workflow context, the next step is a 30-day Discovery Sprint: map one core workflow, draft SOP / KPI baseline, and validate one AI or automation quick win.",
-    book: "Book a 30-minute Workflow Review",
+    book: "Book a consultation",
     leadTitle: "Want follow-up? You can voluntarily leave your contact details",
     leadIntro:
       "Leave your company, email, and WhatsApp only if you want InnovateXP to follow up on this workflow health check. Do not enter customer lists or sensitive operational data in this public form.",
@@ -141,7 +141,7 @@ const copy = {
     leadSending: "Sending...",
     leadSuccess: "Received. InnovateXP will follow up.",
     leadRequired: "Please enter company, valid email, WhatsApp, and tick consent.",
-    leadFail: "Could not submit right now. Please book a 30-minute Workflow Review directly.",
+    leadFail: "Could not submit right now. Please book a consultation directly.",
     questions: {
       industry: "Which industry best describes you?",
       teamSize: "Approximate team size?",

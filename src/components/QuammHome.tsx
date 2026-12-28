@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { AtelierWebsiteLink } from "@/components/AtelierWebsiteLink";
 import Link from "next/link";
 import Header from "@/app/components/Header";
 import { useLanguage } from "@/app/LanguageContext";
@@ -13,6 +14,8 @@ import { trackBookingCtaClick } from "@/lib/analytics";
 import { useLocalizedHref } from "@/hooks/useLocalizedHref";
 import { WorkflowMethod } from "@/components/WorkflowMethod";
 import { SolutionPreview } from "@/components/SolutionPreview";
+import { PartnerCredential, SalesEnablement } from "@/components/SalesEnablement";
+import { BuyerQuestions } from "@/components/BuyerQuestions";
 
 const sectionClass = "mx-auto max-w-7xl px-5 py-16 md:px-10 md:py-24";
 const titleClass = "max-w-[24ch] text-[clamp(2rem,4.5vw,4.2rem)] font-normal leading-[1.2] tracking-[-0.025em]";
@@ -37,6 +40,7 @@ export function QuammHome() {
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#6f5436]">Larry Lo / InnovateXP</p>
             <h1 id="home-title" className="mt-5 max-w-[19ch] text-[clamp(2.2rem,5vw,5.3rem)] font-normal leading-[1.16] tracking-[-0.035em]">{c.headline}</h1>
             <p data-geo-answer className="mt-7 max-w-[52ch] text-lg leading-9">{c.introduction}</p>
+            <PartnerCredential locale={locale} />
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <Link href={bookingHref} onClick={() => trackBookingCtaClick("hero")} className="inline-flex min-h-12 items-center justify-center bg-[#251f19] px-6 py-3 text-sm font-semibold text-[#fffdfa] hover:bg-[#654b32] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">{bookingLabel}</Link>
               <a href="#case-study" className={linkClass}>{c.cases}</a>
@@ -58,6 +62,9 @@ export function QuammHome() {
           </div>
         </section>
 
+        <section id="sales-enablement" className="border-t border-[#d8cfc2]"><div className={sectionClass}><SalesEnablement locale={locale} /></div></section>
+
+        <BuyerQuestions locale={locale} />
         <section id="method" className="border-t border-[#d8cfc2]"><div className={sectionClass}><WorkflowMethod locale={locale} /></div></section>
 
         <section id="case-study" className="border-t border-[#d8cfc2]" aria-labelledby="case-title">
@@ -92,7 +99,7 @@ export function QuammHome() {
 
         <section id="contact" className="border-t border-[#d8cfc2] bg-[#e6dccd]" aria-labelledby="contact-title"><div className={sectionClass}><h2 id="contact-title" className={titleClass}>{content.finalCta.title}</h2><p className="mt-6 max-w-3xl text-lg leading-8">{c.bookingNotes[0]}</p><p className="mt-4 text-sm">Snapshot {formatHkd(PRICING.quickCash.aiReadinessAssessment, locale)} · Discovery ≤10: {formatHkd(PRICING.consultancy.discoverySprint30Day, locale)} / 11–30: {formatHkd(PRICING.consultancy.discoveryWorkshop11To30, locale)}</p><div className="mt-8 flex flex-wrap items-center gap-6"><Link href={bookingHref} onClick={() => trackBookingCtaClick("final_cta")} className="inline-flex min-h-12 items-center bg-[#251f19] px-6 py-3 text-sm font-semibold text-[#fffdfa] hover:bg-[#654b32]">{bookingLabel}</Link><a href={getWhatsAppHref(locale)} className={linkClass}>{secondaryWhatsAppLabel(locale)}</a></div></div></section>
       </main>
-      <footer className="border-t border-[#d8cfc2] px-5 py-10 text-sm md:px-10"><div className="mx-auto flex max-w-7xl flex-col gap-6"><a className="w-fit underline underline-offset-4" href={`mailto:${HOMEPAGE_PLACEHOLDERS.emailAddress}`}>{HOMEPAGE_PLACEHOLDERS.emailAddress}</a><nav className="flex flex-wrap gap-x-6 gap-y-4" aria-label="Footer">{navigation.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}<a className="underline underline-offset-4" href={HOMEPAGE_PLACEHOLDERS.instagramUrl} rel="me noopener noreferrer" target="_blank">Instagram</a><a className="underline underline-offset-4" href={HOMEPAGE_PLACEHOLDERS.threadsUrl} rel="me noopener noreferrer" target="_blank">Threads</a><a className="underline underline-offset-4" href={HOMEPAGE_PLACEHOLDERS.linkedinUrl} rel="me noopener noreferrer" target="_blank">LinkedIn</a><Link href={loc("/privacy-policy")}>{content.footer.privacy}</Link></nav></div></footer>
+      <footer className="border-t border-[#d8cfc2] px-5 py-10 text-sm md:px-10"><div className="mx-auto flex max-w-7xl flex-col gap-6"><a className="w-fit underline underline-offset-4" href={`mailto:${HOMEPAGE_PLACEHOLDERS.emailAddress}`}>{HOMEPAGE_PLACEHOLDERS.emailAddress}</a><nav className="flex flex-wrap gap-x-6 gap-y-4" aria-label="Footer">{navigation.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}<a className="underline underline-offset-4" href={HOMEPAGE_PLACEHOLDERS.instagramUrl} rel="me noopener noreferrer" target="_blank">Instagram</a><a className="underline underline-offset-4" href={HOMEPAGE_PLACEHOLDERS.threadsUrl} rel="me noopener noreferrer" target="_blank">Threads</a><a className="underline underline-offset-4" href={HOMEPAGE_PLACEHOLDERS.linkedinUrl} rel="me noopener noreferrer" target="_blank">LinkedIn</a><AtelierWebsiteLink /><Link href={loc("/privacy-policy")}>{content.footer.privacy}</Link></nav></div></footer>
     </div>
   );
 }

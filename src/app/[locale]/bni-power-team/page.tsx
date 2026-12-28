@@ -70,7 +70,7 @@ export default async function BniPowerTeamPage({
               SmartSales CRM
             </Link>
             <Link href={`/${loc}/bookme`} className="text-brand-primary underline-offset-2 hover:underline">
-              {zh ? "預約 30 分鐘診斷" : "Book a 30-min diagnosis"}
+              {zh ? "預約 服務諮詢" : "Book a consultation"}
             </Link>
           </nav>
         </section>

@@ -85,7 +85,7 @@ function pricingCards(locale: AppLocale) {
   const money = (n: number) => formatHkd(n, zh ? "zh-hk" : "en");
   return [
     {
-      name: zh ? "30 分鐘業務聽診" : locale === "ja" ? "30分業務診断" : locale === "de" ? "30-Min. Business-Diagnose" : "30-min Business Workflow Diagnosis",
+      name: zh ? "服務諮詢" : locale === "ja" ? "30分業務診断" : locale === "de" ? "30-Min. Business-Diagnose" : "consultation",
       price: zh ? "免費入口" : locale === "ja" ? "無料入口" : locale === "de" ? "Kostenloser Einstieg" : "Free entry",
       note: zh
         ? "聽完先講下一步——落地、陪跑，定係直講你暫時唔使買系統"
@@ -422,7 +422,7 @@ const zhHk: L = {
     afterDiagnosis: "你今次最想聽診之後拎到咩？（可多選）",
     toolAttitude: "你對導入工具／AI 嘅態度？",
     constraints: "有冇硬性限制我哋要知？（可空）",
-    startWhen: "希望幾快開始 30 分鐘聽診？",
+    startWhen: "希望幾快開始 服務諮詢？",
     preferredSlots: "方便聽診嘅時段？（可多選）",
     notes: "有冇想補充？（可空）",
   },
@@ -444,7 +444,7 @@ const zhHk: L = {
     eyebrow: "業務聽診入口",
     title: "業務聽診前小問卷（約 2 分鐘）",
     intro: "帶你最亂嗰條線嚟。聽完先講下一步——落地、陪跑，定係直講你暫時唔使買系統。",
-    privacy: "請勿貼上客戶名單、財務明細或敏感個人資料。呢份問卷只用作準備 30 分鐘業務聽診。",
+    privacy: "請勿貼上客戶名單、財務明細或敏感個人資料。呢份問卷只用作準備 服務諮詢。",
     sectionA: "A. 基本資料",
     sectionB: "B. 而家最痛嘅一條線",
     sectionC: "C. 期望同邊界",
@@ -482,7 +482,7 @@ const zhTw: L = {
     afterDiagnosis: "您這次最想聽診之後拿到什麼？（可多選）",
     toolAttitude: "您對導入工具／AI 的態度？",
     constraints: "有沒有硬性限制我們要知道？（可空）",
-    startWhen: "希望多快開始 30 分鐘聽診？",
+    startWhen: "希望多快開始 服務諮詢？",
     preferredSlots: "方便聽診的時段？（可多選）",
     notes: "有沒有想補充？（可空）",
   },
@@ -548,7 +548,7 @@ const zhTw: L = {
     ...zhHk.shell,
     title: "業務聽診前小問卷（約 2 分鐘）",
     intro: "帶你最亂的那條線來。聽完再講下一步——落地、陪跑，或直接告訴你暫時不必買系統。",
-    privacy: "請勿貼上客戶名單、財務明細或敏感個人資料。本問卷只用來準備 30 分鐘業務聽診。",
+    privacy: "請勿貼上客戶名單、財務明細或敏感個人資料。本問卷只用來準備 服務諮詢。",
     sectionB: "B. 現在最痛的一條線",
     sectionC: "C. 期望與邊界",
     successBody:
@@ -648,7 +648,7 @@ const en: L = {
     afterDiagnosis: "What do you most want after the diagnosis? (multi-select)",
     toolAttitude: "How do you feel about adopting tools / AI?",
     constraints: "Any hard constraints we should know? (optional)",
-    startWhen: "How soon do you want the 30-min diagnosis?",
+    startWhen: "How soon do you want the consultation?",
     preferredSlots: "Preferred time windows? (multi-select)",
     notes: "Anything else to add? (optional)",
   },
@@ -672,7 +672,7 @@ const en: L = {
     intro:
       "Bring your messiest workflow. After the call we’ll say next steps — land, co-run, or plainly that you shouldn’t buy a system yet.",
     privacy:
-      "Do not paste customer lists, financial details, or sensitive personal data. This form only prepares your 30-minute Business Workflow Diagnosis.",
+      "Do not paste customer lists, financial details, or sensitive personal data. This form only prepares your consultation.",
     sectionA: "A. Basics",
     sectionB: "B. The line that hurts most",
     sectionC: "C. Expectations & boundaries",
@@ -705,7 +705,7 @@ const ja: L = {
     ...en.shell,
     title: "業務診断前ミニ質問（約2分）",
     intro: "いちばん乱れている業務ラインを持ってきてください。診断後に次の一手——実装・伴走、または「今は買わなくてよい」と率直に伝えます。",
-    privacy: "顧客リストや財務詳細、機微な個人情報は入力しないでください。本フォームは30分の業務診断準備のみに使います。",
+    privacy: "顧客リストや財務詳細、機微な個人情報は入力しないでください。本フォームは相談準備のみに使います。",
     sectionA: "A. 基本情報",
     sectionB: "B. いちばん痛いライン",
     sectionC: "C. 期待と境界",
@@ -731,7 +731,7 @@ const ja: L = {
     monthlyLoss: "このまま続くと、月に何を失いそうですか？（概算可）",
     afterDiagnosis: "診断後に得たいものは？（複数可）",
     toolAttitude: "ツール／AI導入への姿勢は？",
-    startWhen: "30分診断はいつ頃希望ですか？",
+    startWhen: "相談はいつ頃希望ですか？",
     preferredSlots: "都合のよい時間帯は？（複数可）",
     notes: "補足はありますか？（任意）",
   },
@@ -748,7 +748,7 @@ const de: L = {
     intro:
       "Bringen Sie Ihre chaotischste Linie mit. Danach sagen wir den nächsten Schritt — Umsetzung, Begleitung oder klar: noch kein System kaufen.",
     privacy:
-      "Keine Kundenlisten, Finanzdetails oder sensible Personendaten. Nur zur Vorbereitung der 30-Minuten-Diagnose.",
+      "Keine Kundenlisten, Finanzdetails oder sensible Personendaten. Nur zur Vorbereitung der Beratung.",
     sectionA: "A. Grundlagen",
     sectionB: "B. Die schmerzhafteste Linie",
     sectionC: "C. Erwartungen & Grenzen",

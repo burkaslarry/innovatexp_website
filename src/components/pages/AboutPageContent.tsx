@@ -9,6 +9,8 @@ import { getSpeakingRecords } from "@/content/case-studies";
 import { AUTHOR } from "@/lib/author";
 import { withLocale } from "@/lib/i18n-routing";
 import { useLanguage } from "@/app/LanguageContext";
+import { PartnerCredential } from "@/components/SalesEnablement";
+import { getSalesEnablementCopy } from "@/content/sales-enablement";
 
 export function AboutPageContent() {
   const { locale } = useLanguage();
@@ -23,6 +25,8 @@ export function AboutPageContent() {
         </div>
         <div>
           <p data-geo-answer className="text-lg leading-8">{experience.aboutIntro}</p>
+          <PartnerCredential locale={locale} />
+          <p className="mt-2 text-sm leading-7 text-[color:var(--text-secondary)]">{getSalesEnablementCopy(locale).partnerNote}</p>
           <p className="mt-5 text-base leading-8 text-[color:var(--text-secondary)]">{experience.aboutBoundary}</p>
           <div className="mt-6 flex flex-wrap gap-6">
             <a href={AUTHOR.linkedInPersonal} rel="noopener noreferrer" target="_blank" className="inline-flex min-h-11 items-center underline underline-offset-4">{experience.profile}</a>

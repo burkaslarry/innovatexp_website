@@ -85,7 +85,7 @@ const copy = {
     trialMonth: "Maintenance (3 tiers)",
     trialFunnelTitle: "After the experience",
     trialFunnelSteps: [
-      "30-minute review → maintain / upgrade / stop",
+      "consultation → maintain / upgrade / stop",
       "Feedback form → return discount",
       "Referral / BNI discounts available",
     ],

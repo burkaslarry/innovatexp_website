@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { AtelierWebsiteLink } from "@/components/AtelierWebsiteLink";
 import Header from "@/app/components/Header";
 import { BookingCtaButton } from "@/components/BookingCtaButton";
 import { getHomepageContent, getMainNavigation, HOMEPAGE_PLACEHOLDERS } from "@/content/homepage";
@@ -57,6 +58,7 @@ export function SitePageShell({
           <a href={HOMEPAGE_PLACEHOLDERS.threadsUrl} rel="me noopener noreferrer" target="_blank">Threads</a>
           <a href={HOMEPAGE_PLACEHOLDERS.linkedinUrl} rel="me noopener noreferrer" target="_blank">LinkedIn</a>
           <a href={loc("/privacy-policy")}>{content.footer.privacy}</a>
+          <AtelierWebsiteLink />
           <a href={loc("/purchase-terms")}>{locale.startsWith("zh") ? "購買及退款條款" : "Purchase and refund terms"}</a>
         </div>
       </footer>

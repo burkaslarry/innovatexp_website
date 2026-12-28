@@ -5,17 +5,17 @@ import { LOCALES, type AppLocale } from "@/lib/i18n-routing";
 const PUBLISHED = "2026-11-10";
 
 const CTA: Record<AppLocale, string> = {
-  "zh-hk": "帶一個匿名流程例子，預約 30 分鐘業務聽診（bookme）。先確認問題、負責人同下一步；需要書面診斷先 Snapshot，要 30／60／90 日計劃先 Discovery（／ai-consulting）。",
-  "zh-tw": "帶一個匿名流程範例，預約 30 分鐘業務診斷（bookme）。先確認問題、負責人與下一步；需要書面診斷再 Snapshot，要 30／60／90 日計畫再 Discovery（／ai-consulting）。",
-  en: "Bring one anonymised workflow example to a 30-minute diagnosis on bookme. Confirm the problem, owner and next step first. Use Snapshot for written diagnosis; Discovery (/ai-consulting) for a 30/60/90-day plan.",
-  ja: "匿名化した業務例を1件用意し、bookme で30分の業務診断を予約してください。課題・担当・次の一歩を先に確認します。書面診断は Snapshot、30／60／90日計画は Discovery（／ai-consulting）です。",
-  de: "Bringen Sie einen anonymisierten Ablauf zur 30-Minuten-Diagnose über bookme. Klären Sie Problem, Verantwortung und nächsten Schritt. Snapshot für die schriftliche Diagnose; Discovery (/ai-consulting) für den 30/60/90-Tage-Plan.",
+  "zh-hk": "帶一個匿名流程例子，預約 服務諮詢（bookme）。先確認問題、負責人同下一步；需要書面診斷先 Snapshot，要 30／60／90 日計劃先 Discovery（／ai-consulting）。",
+  "zh-tw": "帶一個匿名流程範例，預約 服務諮詢（bookme）。先確認問題、負責人與下一步；需要書面診斷再 Snapshot，要 30／60／90 日計畫再 Discovery（／ai-consulting）。",
+  en: "Bring one anonymised workflow example to a consultation on bookme. Confirm the problem, owner and next step first. Use Snapshot for written diagnosis; Discovery (/ai-consulting) for a 30/60/90-day plan.",
+  ja: "匿名化した業務例を1件用意し、bookme で相談を予約してください。課題・担当・次の一歩を先に確認します。書面診断は Snapshot、30／60／90日計画は Discovery（／ai-consulting）です。",
+  de: "Bringen Sie einen anonymisierten Ablauf zur Beratung über bookme. Klären Sie Problem, Verantwortung und nächsten Schritt. Snapshot für die schriftliche Diagnose; Discovery (/ai-consulting) für den 30/60/90-Tage-Plan.",
 };
 
 const REFERENCES = {
   snapshot: { href: "/services/snapshot", labels: ["Snapshot 範圍", "Snapshot 範圍", "Snapshot scope", "Snapshotの範囲", "Snapshot-Leistungsumfang"] },
   discovery: { href: "/ai-consulting", labels: ["Discovery 與 AI 顧問", "Discovery 與 AI 顧問", "Discovery and AI consulting", "Discovery・AIコンサルティング", "Discovery und KI-Beratung"] },
-  bookme: { href: "/bookme", labels: ["預約 30 分鐘聽診", "預約 30 分鐘診斷", "Book a 30-minute diagnosis", "30分診断を予約", "30-Minuten-Diagnose buchen"] },
+  bookme: { href: "/bookme", labels: ["預約 服務諮詢", "預約 服務諮詢", "Book a consultation", "相談を予約", "Beratung buchen"] },
   fitness: { href: "/fitnessxp", labels: ["FitnessXP 課堂管理", "FitnessXP 課堂管理", "FitnessXP class ops", "FitnessXPクラス管理", "FitnessXP-Kursbetrieb"] },
   events: { href: "/eventxp", labels: ["EventXP 活動流程", "EventXP 活動流程", "EventXP event workflows", "EventXPのイベント業務", "EventXP-Veranstaltungsabläufe"] },
   crm: { href: "/smartsales-crm", labels: ["SmartSales 範圍與收費", "SmartSales 範圍與收費", "SmartSales scope and pricing", "SmartSalesの範囲と料金", "SmartSales: Umfang und Preise"] },
@@ -93,7 +93,7 @@ export const INDUSTRY_CASE_BLOG_POSTS: WorkflowBlogPost[] = [
       sections: [
         section("問題：預約同跟進斷線", "合成例子：教練用 WhatsApp 收預約，Excel 記出席，缺席要老闆半夜先發現。無人共用「已確認／候補／已提醒」狀態。呢篇唔係某間命名客戶證言。"),
         section("30 日試點做咗咩", "第 1 週畫清預約來源、確認規則同缺席定義。第 2–3 週用同一範本回覆同課堂前提醒，所有對外訊息要負責人批核。第 4 週對比回覆工時同漏跟次數。可選對照 FitnessXP 課堂管理範圍，但試點可先唔買系統。"),
-        section("人審、資料邊界同結果", "AI 只草擬提醒；發送前要人睇。電話、付款、醫療相關備註唔送公開模型。例子結果：跟進工時約減半至三分二，漏跟由每週數宗降至接近零（示範範圍）。下一步：Snapshot 書面診斷，或 bookme 免費 30 分鐘。"),
+        section("人審、資料邊界同結果", "AI 只草擬提醒；發送前要人睇。電話、付款、醫療相關備註唔送公開模型。例子結果：跟進工時約減半至三分二，漏跟由每週數宗降至接近零（示範範圍）。下一步：Snapshot 書面診斷，或 bookme 服務諮詢。"),
       ],
       limitations: "工時同錯誤率係合成例子範圍，唔係公開客戶數字，亦唔保證你間工作室同樣結果。涉及個人資料要核對用途同同意；本文唔係法律意見。",
       faqs: [
@@ -198,7 +198,7 @@ export const INDUSTRY_CASE_BLOG_POSTS: WorkflowBlogPost[] = [
         { question: "培訓中心可用 AI 催交文件嗎？", answer: "可以草擬提醒，但發送要人審，唔好把身份證明餵公開 AI。" },
         { question: "一定要換學務系統？", answer: "唔一定。多數先執狀態同提醒已經夠試 30 日。" },
         { question: "點樣量度？", answer: "記每週漏件宗數同行政跟進工時，前後對比。" },
-        { question: "點聯絡？", answer: "bookme 免費 30 分鐘，或睇／ai-consulting。" },
+        { question: "點聯絡？", answer: "bookme 服務諮詢，或睇／ai-consulting。" },
       ],
     },
     "zh-tw": {
@@ -217,7 +217,7 @@ export const INDUSTRY_CASE_BLOG_POSTS: WorkflowBlogPost[] = [
         { question: "培訓中心可用 AI 催交文件嗎？", answer: "可草擬提醒，發送需人審，不要把身分證明餵公開 AI。" },
         { question: "一定要換學務系統嗎？", answer: "不一定。先整理狀態與提醒即可試 30 日。" },
         { question: "如何量度？", answer: "記錄每週漏件數與行政工時並前後對比。" },
-        { question: "如何聯絡？", answer: "bookme 免費 30 分鐘，或見／ai-consulting。" },
+        { question: "如何聯絡？", answer: "bookme 服務諮詢，或見／ai-consulting。" },
       ],
     },
     en: {

@@ -16,7 +16,8 @@ test("main navigation preserves the six public destinations in every locale", ()
 test("booking stays same-origin and WhatsApp contact stays behind the proxy", () => {
   for (const locale of LOCALES) {
     assert.equal(getBookingHref(locale), `/${locale}/bookme`);
-    assert.match(primaryCtaLabel(locale), /30/);
+    assert.ok(primaryCtaLabel(locale).trim());
+    assert.doesNotMatch(primaryCtaLabel(locale), /30|免費|free/i);
     assert.match(secondaryWhatsAppLabel(locale), /WhatsApp/);
     assert.match(getWhatsAppHref(locale), /^\/api\/whatsapp\?/);
     assert.doesNotMatch(getWhatsAppHref(locale), /wa\.me|phone=/);
@@ -34,7 +35,7 @@ test("each locale exposes complete workflow, service and booking content", () =>
     assert.match(c.aboutIntro, /14/);
     assert.ok(c.steps.every(step => step.input && step.output && step.decision));
     assert.ok(c.solutions.every(solution => solution.boundary && solution.href.startsWith("/")));
-    assert.match(c.bookingNotes[0], /30/);
+    assert.doesNotMatch(c.bookingNotes[0], /免費|free|kostenlos|無料/i);
     assert.match(c.bookingNotes[0], /Snapshot/);
   }
 });

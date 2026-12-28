@@ -1,6 +1,7 @@
 import type { AppLocale } from "@/lib/i18n-routing";
 import type { ServicePageContent, ServicePageSlug, VisionCopy } from "@/types/marketing";
 import { PRICING, formatHkd } from "@/content/pricing";
+import { getSalesEnablementCopy } from "@/content/sales-enablement";
 
 function consultancyDisplayPrices(locale: "en" | "zh-hk") {
   const scoped =
@@ -37,13 +38,13 @@ const commonRelatedLinks = [
 const aiTraining: ServicePageContent = {
   slug: "ai-training",
   schemaKind: "Course",
-  title: "AI Training / AI 教班 for Schools, SMEs, and Business Teams",
-  metaTitle: "AI Training Hong Kong | Schools & SMEs | InnovateXP",
+  title: "Practical AI Sales Follow-up Training & Workflow Design",
+  metaTitle: "AI Training Hong Kong | Workshops & Workflow Design | InnovateXP",
   metaDescription:
-    "Practical AI training by InnovateXP for Hong Kong schools, SMEs, and business teams: prompts, tools, AI-assisted coding, chatbots, and workflow automation.",
+    "Practical AI workshops with workflow design for Hong Kong SMEs: sales follow-up, approved FAQs, customer-service chatbots and GEO visibility. Production implementation scoped separately.",
   eyebrow: "Founder-led AI training",
   intro:
-    "InnovateXP runs practical AI training for Hong Kong schools, SMEs, and business teams that need more than a tool demo. InnovateXP teaches teams how to use AI in real work: research, writing, customer follow-up, coding support, chatbot prototyping, and workflow automation. Cantonese/English delivery is available, with Traditional Chinese phrases and examples for local teams searching for AI 教班 and 中小企 AI 升級.",
+    "Founder-led practical AI workshops for SME owners, sales and customer-service teams. Bring a real enquiry or follow-up scenario: we combine workflow design with practice on approved FAQ answers, follow-up drafts, chatbot boundaries and GEO content. Cantonese / English delivery is available. Agree scope before booking; production implementation is separate.",
   audience: [
     "Schools, education centres, and student groups exploring practical AI literacy.",
     "SME owners and managers who want staff to use AI safely in daily operations.",
@@ -117,10 +118,10 @@ const aiCoaching: ServicePageContent = {
   title: "What is AI co-run for a Hong Kong SME?",
   metaTitle: "What is AI co-run for Hong Kong SMEs? | InnovateXP",
   metaDescription:
-    "AI co-run means Larry Lo stays with your team after a 30-minute diagnosis: one workflow, SOPs, and a pilot. 30-day Discovery from HK$6,880; 3-month Foundation from HK$29,800 after diagnosis.",
+    "AI co-run means Larry Lo stays with your team after a consultation: one workflow, SOPs, and a pilot. 30-day Discovery from HK$6,880; 3-month Foundation from HK$29,800 after diagnosis.",
   eyebrow: "AI Business Upgrade programs",
   intro:
-    "AI co-run means Larry Lo stays with your team after a 30-minute diagnosis and lands one workflow — not a slide deck. 30-day Discovery from HK$6,880; 3-month Foundation from HK$29,800 after diagnosis.",
+    "AI co-run means Larry Lo stays with your team after a consultation and lands one workflow — not a slide deck. 30-day Discovery from HK$6,880; 3-month Foundation from HK$29,800 after diagnosis.",
   audience: [
     "SME owners who want to adopt AI but do not know which workflow should come first.",
     "Operations, sales, marketing, and admin teams that need hands-on support after training.",
@@ -245,7 +246,7 @@ const aiCoaching: ServicePageContent = {
   },
   relatedLinks: commonRelatedLinks,
   cta: {
-    label: "Book a 30-minute Workflow Review",
+    label: "Book a consultation",
     href: "/bookme",
     note: "Bring one workflow you want to improve, or ask us to help identify the best starting point.",
   },
@@ -433,13 +434,13 @@ export const servicePages: Record<ServicePageSlug, ServicePageContent> = {
 const servicePagesZhTw: Record<ServicePageSlug, ServicePageContent> = {
   "ai-training": {
     ...aiTraining,
-    title: "AI 培訓／AI 教班：給學校、中小企業與商務團隊",
-    metaTitle: "AI 培訓／AI 教班｜學校與中小企業 AI 實務課程｜InnovateXP",
+    title: "香港 AI 培訓與實戰工作坊｜Sales Funnel・FAQ Design・Chatbot・GEO",
+    metaTitle: "香港 AI 培訓｜FAQ Design・Chatbot・GEO 工作坊｜InnovateXP",
     metaDescription:
-      "InnovateXP 為學校、中小企業與商務團隊提供實務 AI 培訓：提示工程、AI 工具、AI 輔助編程、聊天機器人原型與工作流程自動化。",
+      "InnovateXP AI 實戰工作坊包含約定範圍的流程設計，聚焦銷售跟進、FAQ、AI 客服與 GEO。參與工作坊並填寫課後問卷，下次服務九折；正式系統實作另行報價。",
     eyebrow: "創辦人親自主講的 AI 培訓",
     intro:
-      "InnovateXP 的 AI 培訓不是單純工具展示，而是協助學校、中小企業與商務團隊把 AI 用在真實工作：研究、寫作、客戶跟進、編程輔助、聊天機器人原型與流程自動化。課程可用粵語／英語進行，並加入繁體中文與香港、台灣團隊熟悉的 business workflow 例子，適合搜尋 AI 教班、中小企 AI 升級與 AI 工作流的團隊。",
+      "由 Larry Lo 親自帶領，為中小企業主、銷售與客服團隊而設。帶一個真實查詢或跟進情境，結合流程設計與實戰練習，整理 FAQ 答案、跟進訊息、Chatbot 回答界線及 GEO 內容。可用粵語／英語進行；預約前確認範圍，正式系統實作另行報價。",
     audience: [
       "正在建立 AI 素養的學校、教育中心與學生團體。",
       "希望員工安全使用 AI 處理日常工作的中小企業主與主管。",
@@ -504,7 +505,7 @@ const servicePagesZhTw: Record<ServicePageSlug, ServicePageContent> = {
       "AI 陪跑即係聽診之後，Larry Lo 同團隊一齊落地一條流程，而唔係交一份 slide。30 日 Discovery HK$6,880 起；3 個月 Foundation HK$29,800 起（聽診後確認）。",
     eyebrow: "AI 商業升級陪跑",
     intro:
-      "AI 陪跑即係 30 分鐘業務聽診之後，Larry Lo 同團隊一齊落地一條流程，而唔係交一份 slide。30 日 Discovery HK$6,880 起；3 個月 Foundation HK$29,800 起（聽診後確認）。唔會一開始叫你重做系統。",
+      "AI 陪跑即係 服務諮詢之後，Larry Lo 同團隊一齊落地一條流程，而唔係交一份 slide。30 日 Discovery HK$6,880 起；3 個月 Foundation HK$29,800 起（聽診後確認）。唔會一開始叫你重做系統。",
     audience: [
       "想導入 AI、但不知道第一條流程該從哪裡開始的中小企業主。",
       "培訓後需要 hands-on support 的營運、銷售、行銷與行政團隊。",
@@ -780,10 +781,10 @@ const servicePagesJa: Record<ServicePageSlug, ServicePageContent> = {
     title: "香港のAI伴走とは？診断のあと、1つの業務を一緒に定着させる",
     metaTitle: "香港のAI伴走とは？診断後3ヶ月 HK$29,800から",
     metaDescription:
-      "AI伴走は30分の業務診断のあと、Larry Lo がチームと1つの業務を定着させます。スライド納品ではありません。30日 Discovery は HK$6,880 から。3ヶ月 Foundation は診断後 HK$29,800 から。",
+      "AI伴走は相談のあと、Larry Lo がチームと1つの業務を定着させます。スライド納品ではありません。30日 Discovery は HK$6,880 から。3ヶ月 Foundation は診断後 HK$29,800 から。",
     eyebrow: "伴走型 AI 実装コーチング",
     intro:
-      "AI伴走とは、30分の業務診断のあと Larry Lo がチームと一緒に1つの業務を定着させることです。スライドを渡して終わりではありません。30日 Discovery は HK$6,880 から。3ヶ月 Foundation は診断後 HK$29,800 から。",
+      "AI伴走とは、相談のあと Larry Lo がチームと一緒に1つの業務を定着させることです。スライドを渡して終わりではありません。30日 Discovery は HK$6,880 から。3ヶ月 Foundation は診断後 HK$29,800 から。",
     audience: [
       "AI を導入したいが、最初の業務フローが決まっていない SME 経営者。",
       "研修後に実践支援を必要とする業務、営業、マーケ、管理チーム。",
@@ -905,10 +906,10 @@ const servicePagesDe: Record<ServicePageSlug, ServicePageContent> = {
     title: "Was ist AI-Co-Run für Hongkong-KMU?",
     metaTitle: "Was ist AI-Co-Run? | Nach der Diagnose ab HK$29.800",
     metaDescription:
-      "AI-Co-Run heißt: nach einer 30-minütigen Diagnose setzt Larry Lo einen Workflow mit dem Team um — kein Foliensatz. 30-Tage-Discovery ab HK$6.880; 3-Monats-Foundation ab HK$29.800 nach der Diagnose.",
+      "AI-Co-Run heißt: nach einer Beratung setzt Larry Lo einen Workflow mit dem Team um — kein Foliensatz. 30-Tage-Discovery ab HK$6.880; 3-Monats-Foundation ab HK$29.800 nach der Diagnose.",
     eyebrow: "Done-with-you Implementation Coaching",
     intro:
-      "AI-Co-Run bedeutet: nach einer 30-minütigen Diagnose setzt Larry Lo einen Workflow gemeinsam mit dem Team um, statt nur Folien abzugeben. 30-Tage-Discovery ab HK$6.880; 3-Monats-Foundation ab HK$29.800 nach der Diagnose.",
+      "AI-Co-Run bedeutet: nach einer Beratung setzt Larry Lo einen Workflow gemeinsam mit dem Team um, statt nur Folien abzugeben. 30-Tage-Discovery ab HK$6.880; 3-Monats-Foundation ab HK$29.800 nach der Diagnose.",
     audience: [
       "KMU-Inhaber, die AI einsetzen wollen, aber den ersten Workflow noch nicht kennen.",
       "Operations-, Sales-, Marketing- und Admin-Teams, die nach Training praktische Unterstützung brauchen.",
@@ -983,7 +984,24 @@ const servicePagesByLocale: Record<AppLocale, Record<ServicePageSlug, ServicePag
 export const SERVICE_PAGE_SLUGS = Object.keys(servicePages) as ServicePageSlug[];
 
 export function getServicePage(slug: ServicePageSlug, locale: AppLocale): ServicePageContent {
-  return servicePagesByLocale[locale][slug];
+  const page = servicePagesByLocale[locale][slug];
+  if (slug !== "ai-training") return page;
+  const copy = getSalesEnablementCopy(locale);
+  return {
+    ...page,
+    deliverables: copy.deliverables,
+    modules: copy.services.map(item => `${item.title}: ${item.body}`),
+    relatedLinks: [
+      ...page.relatedLinks,
+      { label: "FAQ / Chatbot / GEO", href: "/ai-seo-update-package" },
+      { label: copy.feedback, href: "/ai-feedback-questionnaire" },
+    ],
+    faqs: [
+      ...page.faqs,
+      { question: copy.workshopTitle, answer: `${copy.workshopIntro} ${copy.boundary}` },
+      { question: copy.offerTitle, answer: `${copy.offer} ${copy.redemption}` },
+    ],
+  };
 }
 
 export const innovatexpVision: VisionCopy = {

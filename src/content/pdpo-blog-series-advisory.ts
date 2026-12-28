@@ -10,8 +10,8 @@ const DISCLAIMER: Record<AppLocale, string> = {
 };
 
 const CTA: Record<AppLocale, string> = {
-  "zh-hk": "想先睇一條真實流程？預約 1 小時業務聽診：innovatexp.co/bookme。",
-  "zh-tw": "想先看一條真實流程？預約 1 小時業務診斷：innovatexp.co/bookme。",
+  "zh-hk": "想先睇一條真實流程？預約 服務諮詢：innovatexp.co/bookme。",
+  "zh-tw": "想先看一條真實流程？預約 服務諮詢：innovatexp.co/bookme。",
   en: "Want a first look at one real workflow? Book a 1-hour business diagnosis at innovatexp.co/bookme.",
   ja: "実際の業務を1つ先に見ますか。1時間の業務診断は innovatexp.co/bookme で予約できます。",
   de: "Einen echten Ablauf zuerst ansehen? Buchen Sie eine einstündige Diagnose unter innovatexp.co/bookme.",
@@ -32,7 +32,7 @@ export const PDPO_BLOG_ADVISORY: PdpoPost[] = [
         title: "點揀香港 AI 顧問／ai 顧問公司？中小企 7 條問題",
         excerpt: "揀香港 AI 顧問或 ai 顧問公司，先睇會唔會搵業務樽頸，同肯唔肯講你暫時唔使買系統。",
         directAnswer:
-          "揀香港 AI 顧問／ai 顧問公司，唔好只睇識幾多工具。要睇對方會唔會先搵業務樽頸、交唔交到可落地流程、肯唔肯講你暫時唔使買系統。下一步可以係 Snapshot、Discovery，或先去 bookme 做免費 30 分鐘聽診。",
+          "揀香港 AI 顧問／ai 顧問公司，唔好只睇識幾多工具。要睇對方會唔會先搵業務樽頸、交唔交到可落地流程、肯唔肯講你暫時唔使買系統。下一步可以係 Snapshot、Discovery，或先去 bookme 做服務諮詢。",
         sections: [
           {
             heading: "香港 AI 人工智能公司大致有邊三類？",
@@ -82,7 +82,7 @@ export const PDPO_BLOG_ADVISORY: PdpoPost[] = [
         title: "怎麼挑香港 AI 顧問／AI 顧問公司？中小企業 7 個問題",
         excerpt: "挑選香港 AI 顧問或 AI 顧問公司，先看對方會不會找出業務瓶頸，以及肯不肯說你暫時不必買系統。",
         directAnswer:
-          "挑選香港 AI 顧問／AI 顧問公司，不要只看對方會用多少工具。要看會不會先找出業務瓶頸、交不交得出可落地的流程，以及肯不肯說你暫時不必買系統。下一步可以是 Snapshot、Discovery，或先到 bookme 做免費 30 分鐘診斷。",
+          "挑選香港 AI 顧問／AI 顧問公司，不要只看對方會用多少工具。要看會不會先找出業務瓶頸、交不交得出可落地的流程，以及肯不肯說你暫時不必買系統。下一步可以是 Snapshot、Discovery，或先到 bookme 做服務諮詢。",
         sections: [
           {
             heading: "香港 AI 人工智能公司大致有哪三類？",
@@ -116,7 +116,7 @@ export const PDPO_BLOG_ADVISORY: PdpoPost[] = [
         title: "How to choose a Hong Kong AI consultant or AI consulting firm",
         excerpt: "Choose a Hong Kong AI consultant by whether they find the bottleneck and will say if you should not buy a system yet.",
         directAnswer:
-          "Choose a Hong Kong AI consultant or AI consulting firm by the bottleneck they find, the workflow they can hand over, and whether they will say you should not buy yet. Next steps can be Snapshot, Discovery, or a free 30-minute start on bookme—not tool fluency alone.",
+          "Choose a Hong Kong AI consultant or AI consulting firm by the bottleneck they find, the workflow they can hand over, and whether they will say you should not buy yet. Next steps can be Snapshot, Discovery, or a consultation on bookme—not tool fluency alone.",
         sections: [
           {
             heading: "What are the three kinds of Hong Kong AI companies?",

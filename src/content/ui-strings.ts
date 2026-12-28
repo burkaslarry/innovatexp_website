@@ -95,7 +95,7 @@ const en: UiStrings = {
     cartAria: (n) => `Open inquiry cart, ${n} items`,
   },
   desktopCta: {
-    book: "Book a 30-minute review",
+    book: "Book a consultation",
   },
   cart: {
     emptyAria: "Open inquiry cart",
@@ -178,7 +178,7 @@ const zh: UiStrings = {
     cartAria: (n) => `開啟查詢購物車，${n} 項`,
   },
   desktopCta: {
-    book: "預約 30 分鐘診斷",
+    book: "預約 服務諮詢",
   },
   cart: {
     emptyAria: "開啟查詢購物車",

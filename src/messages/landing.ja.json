@@ -9,7 +9,7 @@
     "cases": "Case",
     "about": "Why me",
     "faq": "FAQ",
-    "cta": "Book a 30-min diagnosis",
+    "cta": "Book a consultation",
     "products": "Products",
     "partnership": "Partners"
   },
@@ -18,7 +18,7 @@
     "title": "香港の3〜30人チーム向けAIビジネスコンサルタント",
     "description": "InnovateXPは香港の3〜30人の中小企業の業務を整えてからAIを入れます。Agilizingの教材は10日から3時間になり、月あたり少なくとも5万香港ドルを削減しました。",
     "fitAudience": "研修センター、福祉団体、専門サービス、ネットショップ向け。ツールを先に買うのではなく、専属のAI顧問から始めたい会社に向きます。",
-    "primaryCta": "Book a 30-min diagnosis",
+    "primaryCta": "Book a consultation",
     "secondaryCta": "Ask on WhatsApp",
     "trustPoints": [
       "14 years in large enterprises",
@@ -273,9 +273,9 @@
     ]
   },
   "finalCta": {
-    "title": "Book a 30-minute diagnosis now",
+    "title": "Book a consultation now",
     "body": "Bring your messiest workflow. After the session we'll say what to land, what to co-run — or that you shouldn't buy a system yet.",
-    "primary": "Book a 30-min diagnosis",
+    "primary": "Book a consultation",
     "secondary": ""
   },
   "partnership": {
@@ -519,7 +519,7 @@
       },
       {
         "question": "How do I book Larry Lo / InnovateXP?",
-        "answer": "Use “Book a 30-min diagnosis” to pick a slot, or ask on WhatsApp. We'll confirm industry, messiest workflow, and expected outcome."
+        "answer": "Use “Book a consultation” to pick a slot, or ask on WhatsApp. We'll confirm industry, messiest workflow, and expected outcome."
       },
       {
         "question": "Who does InnovateXP partner with?",

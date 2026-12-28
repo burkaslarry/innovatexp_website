@@ -65,7 +65,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "有冇資助？", answer: "視乎當期計劃，例如 TVP。名稱同資格發布前核實，唔好憑本頁申請。" },
       { question: "同一般 AI 培訓有咩分別？", answer: "一般課教工具。呢頁係一套真教材由 10 日呢類工時縮短。上完要有人第二日改完發送。" },
     ],
-    cta: "預約 1 小時業務聽診",
+    cta: "預約 服務諮詢",
   },
   "zh-tw": {
     h1: "培訓教材 AI 製作",
@@ -87,7 +87,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "有資助嗎？", answer: "視當期計劃。發布前核實，不要憑本頁申請。" },
       { question: "和一般 AI 培訓有何不同？", answer: "一般課教工具。這一頁是一套真教材的工時縮短，而且第二天有人改完發送。" },
     ],
-    cta: "預約 1 小時業務診斷",
+    cta: "預約 服務諮詢",
   },
   en: {
     h1: "AI training materials",
@@ -109,7 +109,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Is there a grant?", answer: "It depends on the current scheme. Verify before you apply. Do not apply from this page." },
       { question: "How is this different from a generic AI class?", answer: "A class teaches tools. This page is about shortening a real module, with someone editing and sending it the next day." },
     ],
-    cta: "Book a 1-hour diagnosis",
+    cta: "Book a consultation",
   },
   ja: {
     h1: "研修教材のAI制作",
@@ -131,7 +131,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "助成は？", answer: "当期の制度によります。このページから申請しないでください。" },
       { question: "一般的なAI研修との違いは？", answer: "研修は道具を教えます。このページは本物の教材の時間短縮で、翌日に直して送ります。" },
     ],
-    cta: "1時間の診断を予約",
+    cta: "相談を予約",
   },
   de: {
     h1: "KI-Schulungsmaterial",
@@ -153,7 +153,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Gibt es eine Förderung?", answer: "Je nach aktuellem Programm. Nicht anhand dieser Seite beantragen." },
       { question: "Unterschied zu einem allgemeinen KI-Kurs?", answer: "Ein Kurs lehrt Werkzeuge. Diese Seite verkürzt ein echtes Modul, das am nächsten Tag korrigiert und gesendet wird." },
     ],
-    cta: "Einstündige Diagnose buchen",
+    cta: "Beratung buchen",
   },
 };
 

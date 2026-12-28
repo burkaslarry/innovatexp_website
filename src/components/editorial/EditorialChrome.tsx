@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { AtelierWebsiteLink } from "@/components/AtelierWebsiteLink";
 import Header from "@/app/components/Header";
 import { useLanguage } from "@/app/LanguageContext";
 import { getHomepageContent, HOMEPAGE_PLACEHOLDERS } from "@/content/homepage";
@@ -44,6 +45,7 @@ export function EditorialChrome({ children }: { children: ReactNode }) {
             <a href={loc("/services")}>{content.nav.services}</a>
             <a href={`mailto:${HOMEPAGE_PLACEHOLDERS.emailAddress}`}>{HOMEPAGE_PLACEHOLDERS.emailAddress}</a>
             <a href={loc("/privacy-policy")}>{content.footer.privacy}</a>
+            <AtelierWebsiteLink />
           </div>
         </div>
       </footer>

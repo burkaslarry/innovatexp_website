@@ -1,6 +1,8 @@
 /**
  * SERP titles (~50–58 chars) and descriptions (~120–155 chars).
- * Tuned from Search Console (Aug 2026): larry lo, private ai, AI顧問, SmartSales, CRM consulting HK.
+ * Editorial positioning: Hong Kong AI consultant / ai 顧問公司.
+ * Technical focus: Sales Funnel, FAQ Design, Chatbot and GEO.
+ * These targets are not verified rankings or AI recommendations.
  */
 import type { AppLocale } from "@/lib/i18n-routing";
 import { localeUsesChineseCopy } from "@/lib/i18n-routing";
@@ -26,35 +28,35 @@ const HOME: LocalePair = {
   zh: {
     title: "香港 AI 顧問｜ai 顧問公司｜InnovateXP",
     description:
-      "搵香港 AI 顧問／ai 顧問公司？InnovateXP 幫 3–30 人中小企先聽診一條查詢或報價流程。免費 30 分鐘起步；Snapshot／Discovery 再書面落地。預約 bookme。",
+      "香港 AI 顧問公司 InnovateXP，為中小企提供 Sales Funnel 銷售漏斗、FAQ Design 常見問題設計、Chatbot 與 GEO 技術實作，結合工作流程自動化與 AI 培訓。",
   },
   en: {
     title: "Hong Kong AI consultant | AI consulting firm | InnovateXP",
     description:
-      "Looking for a Hong Kong AI consultant or AI consulting firm? InnovateXP diagnoses one enquiry or quote workflow for teams of 3–30. Free 30 minutes; Snapshot/Discovery next. Book at bookme.",
+      "InnovateXP is an AI consulting firm for Hong Kong SMEs, focused on Sales Funnel, FAQ Design, Chatbot and GEO implementation, workflow automation and practical AI training.",
   },
 };
 
 const BOOKME: Record<AppLocale, PageSeo> = {
   "zh-hk": {
-    title: "預約免費 30 分鐘業務聽診｜Larry Lo｜InnovateXP",
-    description: "帶一條最卡嘅流程，同 Larry Lo 傾 30 分鐘。先填簡短問卷再揀時段；首次聽診免費，付費書面診斷同落地服務另行確認。",
+    title: "查詢 AI 顧問服務｜Larry Lo｜InnovateXP",
+    description: "聯絡 Larry Lo，討論 Sales Funnel、FAQ Design、Chatbot 與 GEO 需求。填寫簡短問卷，確認服務範圍；書面診斷與實作另行報價。",
   },
   "zh-tw": {
-    title: "預約免費 30 分鐘業務診斷｜Larry Lo｜InnovateXP",
-    description: "帶來最卡關的一條流程，與 Larry Lo 討論 30 分鐘。填寫簡短問卷後選擇時段；初次診斷免費，付費書面診斷與實施服務另行確認。",
+    title: "查詢 AI 顧問服務｜Larry Lo｜InnovateXP",
+    description: "聯絡 Larry Lo，討論 Sales Funnel、FAQ Design、Chatbot 與 GEO 需求。填寫簡短問卷，確認服務範圍；書面診斷與實作另行報價。",
   },
   en: {
-    title: "Book a free 30-minute workflow diagnosis | Larry Lo",
-    description: "Bring one workflow to a free 30-minute conversation with Larry Lo. Complete the short form and choose a time. Written diagnosis and implementation are separate.",
+    title: "Enquire about AI consulting | Larry Lo | InnovateXP",
+    description: "Discuss Sales Funnel, FAQ Design, Chatbot and GEO requirements with Larry Lo. Complete the short form to confirm scope. Written diagnosis and implementation are quoted separately.",
   },
   ja: {
-    title: "無料30分の業務診断を予約｜Larry Lo｜InnovateXP",
-    description: "課題のある業務を一つ選び、Larry Lo と無料で30分相談。短いフォームを記入し、日時を選びます。書面による診断と実装は別途ご相談ください。",
+    title: "AIコンサルティングのご相談｜Larry Lo｜InnovateXP",
+    description: "Sales Funnel・FAQ Design・Chatbot・GEOについてLarry Loにご相談ください。フォームで要件を確認し、書面診断と実装は別途見積もります。",
   },
   de: {
-    title: "Kostenlose 30-Minuten-Ablaufdiagnose | Larry Lo",
-    description: "Besprechen Sie einen Ablauf 30 Minuten kostenlos mit Larry Lo. Kurzformular ausfüllen und Termin wählen. Schriftliche Diagnose und Umsetzung sind separat.",
+    title: "KI-Beratung anfragen | Larry Lo | InnovateXP",
+    description: "Besprechen Sie Sales Funnel, FAQ Design, Chatbot und GEO mit Larry Lo. Anforderungen per Formular klären; schriftliche Diagnose und Umsetzung werden separat angeboten.",
   },
 };
 
@@ -126,14 +128,14 @@ const AI_CONSULTING: LocalePair = {
   zh: {
     title: "香港 AI 顧問公司｜業務聽診｜InnovateXP",
     description:
-      "香港 AI 顧問公司 InnovateXP：幫 3–30 人團隊先聽診一條流程，再決定 AI、CRM 或自動化。免費 30 分鐘；Snapshot HK$3,880，Discovery HK$6,880 起。",
+      "香港 AI 顧問公司 InnovateXP：為 3–30 人團隊提供 Sales Funnel、FAQ Design、Chatbot 與 GEO 技術實作。Snapshot HK$3,880，Discovery HK$6,880 起。",
     ogTitle: "香港 AI 顧問公司｜業務聽診｜InnovateXP",
     ogDescription: "搵 ai 顧問公司？先聽診一條流程。Snapshot／Discovery 分階；預約 bookme。",
   },
   en: {
     title: "Hong Kong AI consulting firm | Workflow diagnosis | InnovateXP",
     description:
-      "Hong Kong AI consulting firm InnovateXP: diagnose one workflow for teams of 3–30 before AI, CRM or automation. Free 30 minutes; Snapshot HK$3,880; Discovery from HK$6,880.",
+      "Hong Kong AI consulting firm InnovateXP: diagnose one workflow for teams of 3–30 before AI, CRM or automation. Service enquiry; Snapshot HK$3,880; Discovery from HK$6,880.",
     ogTitle: "Hong Kong AI consulting firm | InnovateXP",
     ogDescription: "Need an AI consulting firm? Start with one workflow. Snapshot/Discovery next; book at bookme.",
   },
@@ -271,19 +273,19 @@ const SME_AUTOMATION: LocalePair = {
 
 const HOME_LOCALE: Partial<Record<AppLocale, PageSeo>> = {
   "zh-tw": {
-    title: "香港 AI 顧問｜AI 顧問公司｜InnovateXP",
+    title: "香港 AI 顧問｜ai 顧問公司｜InnovateXP",
     description:
-      "找香港 AI 顧問／AI 顧問公司？InnovateXP 協助 3–30 人中小企業先診斷一條查詢或報價流程。免費 30 分鐘起步；Snapshot／Discovery 再書面落地。預約 bookme。",
+      "香港 AI 顧問公司 InnovateXP，為中小企業提供 Sales Funnel、FAQ Design、Chatbot 與 GEO 技術實作，結合工作流程自動化與 AI 培訓。",
   },
   ja: {
     title: "香港SME向けAI自動化コンサル｜InnovateXP",
     description:
-      "香港の3〜30人チームの問い合わせ、見積もり、引き継ぎを整理。Larry Loとの無料30分診断から始め、必要に応じてAI・CRM・自動化を導入します。",
+      "香港の3〜30人チームの問い合わせ、見積もり、引き継ぎを整理。Larry Loとの相談から始め、必要に応じてAI・CRM・自動化を導入します。",
   },
   de: {
     title: "KI-Automatisierung für Hongkonger KMU | InnovateXP",
     description:
-      "Larry Lo hilft Hongkonger Teams mit 3–30 Personen bei Anfragen, Angeboten und Übergaben. Kostenlose 30-Minuten-Diagnose vor KI, CRM oder Automatisierung.",
+      "Larry Lo hilft Hongkonger Teams mit 3–30 Personen bei Anfragen, Angeboten und Übergaben. Beratung vor KI, CRM oder Automatisierung.",
   },
 };
 
@@ -309,7 +311,7 @@ const AI_CONSULTING_LOCALE: Partial<Record<AppLocale, PageSeo>> = {
   "zh-tw": {
     title: "香港 AI 顧問公司｜業務診斷｜InnovateXP",
     description:
-      "香港 AI 顧問公司 InnovateXP：協助 3–30 人團隊先診斷一條流程，再決定 AI、CRM 或自動化。免費 30 分鐘；Snapshot HK$3,880，Discovery HK$6,880 起。",
+      "香港 AI 顧問公司 InnovateXP：為 3–30 人團隊提供 Sales Funnel、FAQ Design、Chatbot 與 GEO 技術實作。Snapshot HK$3,880，Discovery HK$6,880 起。",
   },
   ja: {
     title: "香港SMEの専属AI顧問｜業務診断｜InnovateXP",

@@ -31,11 +31,11 @@ type SiteExperience = {
 };
 
 const EN: SiteExperience = {
-  headline: "AI consulting for Hong Kong SMEs. Workflow first, then AI.",
-  introduction: "InnovateXP helps teams of 3–30 untangle WhatsApp enquiries, spreadsheets, quotes and handoffs. Start with one stuck workflow, name its owner and next step, then decide whether AI, CRM or automation is needed. If your existing tools are enough, we will say so.",
+  headline: "Hong Kong AI consultant | AI consulting firm",
+  introduction: "InnovateXP is an AI consulting firm for Hong Kong SMEs with teams of 3–30. Our technical focus is Sales Funnel, FAQ Design, Chatbot and GEO, supported by workflow automation and practical AI training. If your existing tools are enough, we will say so.",
   cases: "See actual client work",
   servicesTitle: "Diagnose, implement or maintain?",
-  servicesIntro: "Choose the situation that describes your team. A free 30-minute conversation comes before any paid scope; buying a system is not the default answer.",
+  servicesIntro: "Choose the situation that describes your team. Confirm requirements and scope before choosing technical implementation or training.",
   serviceChoices: [
     { title: "I do not know what to fix first", body: "Clarify one workflow with a Snapshot, or validate a wider scope through a qualified Discovery. Written deliverables are separate from the initial conversation.", href: "/services/snapshot", action: "Compare the starting points" },
     { title: "We know the problem and need to build", body: "Agree the process, data, owner and acceptance cases before quoting AI, CRM or automation implementation.", href: "/ai-consulting", action: "See implementation and acceptance" },
@@ -59,20 +59,20 @@ const EN: SiteExperience = {
   ],
   scope: "Scope to confirm", explore: "Explore the workflow",
   aboutTitle: "Larry Lo. Understand the business before choosing technology.",
-  aboutIntro: "Founder of InnovateXP and an AI business consultant with 14 years of IT delivery experience. I help Hong Kong SMEs clarify one workflow before recommending systems or automation.",
+  aboutIntro: "Larry Lo, founder of InnovateXP and an AI consultant with 14 years of IT delivery experience. My technical focus is Sales Funnel, FAQ Design, Chatbot and GEO, combining workflow design, practical AI training and implementation—with clear ownership and human approval.",
   aboutBoundary: "Client delivery, community speaking and referrals are different relationships. The records below describe the role, not an institutional endorsement. Client results are published only with permission and clear limitations.",
   speakingTitle: "Public sharing and delivery experience",
   speakingIntro: "Dated records identify the actual topic and role. A project showcase is not labelled as a keynote or client project.",
   profile: "Larry's LinkedIn profile",
-  bookingNotes: ["The initial online workflow diagnosis is 30 minutes and free. Snapshot, Discovery and implementation are separately scoped paid services.", "Bring one anonymised enquiry, quote or handoff example. Do not upload client identities, passwords or confidential documents.", "After a successful booking, check the confirmation and calendar details. Use the contact email to ask about changes or cancellations."],
+  bookingNotes: ["Contact InnovateXP about your requirements. Snapshot, Discovery and implementation are separately scoped paid services.", "Bring one anonymised enquiry, quote or handoff example. Do not upload client identities, passwords or confidential documents.", "After a successful booking, check the confirmation and calendar details. Use the contact email to ask about changes or cancellations."],
 };
 
 const ZH: SiteExperience = {
-  headline: "香港中小企 AI 顧問：先執順流程，再落地 AI。",
-  introduction: "InnovateXP 幫 3–30 人團隊執順 WhatsApp 查詢、Excel 跟進、報價同交接。由一條最卡住嘅流程開始，釐清責任同下一步，再判斷需唔需要 AI、CRM 或自動化。現有工具夠用，我哋會直講。",
+  headline: "香港 AI 顧問｜ai 顧問公司｜InnovateXP",
+  introduction: "InnovateXP 服務香港 3–30 人中小企，技術集中 Sales Funnel 銷售漏斗、FAQ Design 常見問題設計、Chatbot 同 GEO。結合工作流程自動化、AI 培訓同技術實作；現有工具夠用，我哋會直講。",
   cases: "睇實際案例",
   servicesTitle: "你需要診斷、落地，定維護？",
-  servicesIntro: "按團隊而家嘅情況揀入口。先有免費 30 分鐘對話，再決定付費範圍；唔係一開始就叫你買系統。",
+  servicesIntro: "按團隊而家嘅情況揀入口。確認需求同範圍，再決定技術實作或培訓方案。",
   serviceChoices: [
     { title: "未知邊條流程值得先改", body: "用 Snapshot 睇清一條流程，或通過資格確認後做 Discovery。書面交付同首次對話係不同範圍。", href: "/services/snapshot", action: "了解起步方案" },
     { title: "問題清楚，需要實作", body: "先確認流程、資料、負責人同驗收情境，再報 AI、CRM 或自動化落地範圍。", href: "/ai-consulting", action: "睇做法與驗收" },
@@ -96,20 +96,20 @@ const ZH: SiteExperience = {
   ],
   scope: "先確認範圍", explore: "了解呢條流程",
   aboutTitle: "Larry Lo｜先聽清楚業務，再揀技術。",
-  aboutIntro: "InnovateXP 創辦人、AI 商業顧問，具 14 年 IT 交付經驗。幫香港中小企先理順一條流程，再按需要建議系統或自動化。",
+  aboutIntro: "Larry Lo｜InnovateXP 創辦人、香港 AI 顧問，具 14 年 IT 交付經驗。技術集中 Sales Funnel、FAQ Design、Chatbot 同 GEO，結合工作流程設計、AI 培訓與技術實作，建立有人負責、有人工審批嘅工作流程。",
   aboutBoundary: "客戶交付、社群分享同互相轉介係不同關係。以下紀錄描述實際角色，唔代表機構背書；客戶成效只會喺獲准及講清限制後公開。",
   speakingTitle: "公開分享與交付經驗",
   speakingIntro: "按日期列出主題同實際角色。項目展示唔會寫成主題演講或客戶委託。",
   profile: "Larry 嘅 LinkedIn",
-  bookingNotes: ["首次網上業務聽診為免費 30 分鐘對話。Snapshot、Discovery 同實作係另外確認範圍嘅付費服務。", "帶一個已遮蓋個人資料嘅查詢、報價或交接例子即可；唔好上載客戶身份、密碼或機密文件。", "預約成功後，請查看確認同日曆資料。需要改期或取消，可以透過聯絡電郵提出。"],
+  bookingNotes: ["聯絡 InnovateXP 傾服務需要。Snapshot、Discovery 同實作係另行確認範圍嘅付費服務。", "帶一個已遮蓋個人資料嘅查詢、報價或交接例子即可；唔好上載客戶身份、密碼或機密文件。", "預約成功後，請查看確認同日曆資料。需要改期或取消，可以透過聯絡電郵提出。"],
 };
 
 const ZH_TW: SiteExperience = {
   ...ZH,
-  headline: "香港中小企業 AI 顧問：先理順流程，再導入 AI。",
-  introduction: "InnovateXP 協助 3–30 人團隊整理 WhatsApp 詢問、Excel 跟進、報價與交接。從一條最卡住的流程開始，釐清責任與下一步，再判斷是否需要 AI、CRM 或自動化。現有工具足夠，我們會直說。",
+  headline: "香港 AI 顧問｜ai 顧問公司｜InnovateXP",
+  introduction: "InnovateXP 服務香港 3–30 人中小企業，技術集中 Sales Funnel 銷售漏斗、FAQ Design 常見問題設計、Chatbot 與 GEO。結合工作流程自動化、AI 培訓與技術實作；現有工具足夠，我們會直說。",
   cases: "查看實際案例", servicesTitle: "你需要診斷、實作，還是維護？",
-  servicesIntro: "依照團隊現況選擇入口。先進行免費 30 分鐘對話，再決定付費範圍，不會一開始就要求購買系統。",
+  servicesIntro: "依照團隊現況選擇入口。確認需求與範圍，再決定技術實作或培訓方案。",
   serviceChoices: [
     { title: "不知道該先改善哪條流程", body: "以 Snapshot 釐清一條流程，或通過資格確認後進行 Discovery。書面交付與初次對話是不同範圍。", href: "/services/snapshot", action: "了解起步方案" },
     { title: "問題明確，需要實作", body: "先確認流程、資料、負責人及驗收情境，再為 AI、CRM 或自動化實作報價。", href: "/ai-consulting", action: "查看做法與驗收" },
@@ -130,17 +130,17 @@ const ZH_TW: SiteExperience = {
     { name: "FitnessXP", problem: "課堂、會籍與提醒分散在不同地方。", workflow: "課堂預約 → 會籍紀錄 → 服務提醒", boundary: "先確認健身房的預約與會籍規則。功能交付不代表保證續會或收入成長。", href: "/fitnessxp" },
   ],
   explore: "了解這條流程", aboutTitle: "Larry Lo｜先了解業務，再選擇技術。",
-  aboutIntro: "InnovateXP 創辦人、AI 商業顧問，具備 14 年 IT 交付經驗。協助香港中小企業先釐清一條流程，再按需要建議系統或自動化。",
+  aboutIntro: "Larry Lo｜InnovateXP 創辦人、香港 AI 顧問，具備 14 年 IT 交付經驗。技術集中 Sales Funnel、FAQ Design、Chatbot 與 GEO，結合工作流程設計、AI 培訓與技術實作，建立責任清楚、有人員審批的工作流程。",
   aboutBoundary: "客戶交付、社群分享與互相轉介是不同關係。以下紀錄描述實際角色，不代表機構背書。客戶成效須經授權並註明限制才會公開。",
   speakingIntro: "依日期列出主題與實際角色。項目展示不會寫成主題演講或客戶委託。", profile: "Larry 的 LinkedIn",
-  bookingNotes: ["首次線上業務診斷為免費 30 分鐘對話。Snapshot、Discovery 與實作是另外確認範圍的付費服務。", "準備一個已匿名處理的詢問、報價或交接例子即可；請勿上傳客戶身分、密碼或機密文件。", "預約成功後，請查看確認與日曆資料。需要改期或取消，請透過聯絡電子郵件提出。"],
+  bookingNotes: ["聯絡 InnovateXP 討論服務需求。Snapshot、Discovery 與實作是另行確認範圍的付費服務。", "準備一個已匿名處理的詢問、報價或交接例子即可；請勿上傳客戶身分、密碼或機密文件。", "預約成功後，請查看確認與日曆資料。需要改期或取消，請透過聯絡電子郵件提出。"],
 };
 
 const JA: SiteExperience = {
   headline: "香港の中小企業向けAI顧問。業務を整えてからAIを。",
   introduction: "InnovateXPは3〜30人のチームのWhatsApp問い合わせ、表計算、見積もり、引き継ぎを整理します。まず一つの業務と責任者、次の行動を明確にし、AI・CRM・自動化が必要か判断します。既存ツールで十分なら、そうお伝えします。",
   cases: "実際の事例を見る", servicesTitle: "診断、実装、それとも保守？",
-  servicesIntro: "チームの状況から選べます。まず無料の30分相談、その後に有料の範囲を確認します。システム購入が前提ではありません。",
+  servicesIntro: "チームの状況から選べます。まず相談、その後に有料の範囲を確認します。システム購入が前提ではありません。",
   serviceChoices: [
     { title: "何から直すか分からない", body: "Snapshotで一つの業務を整理し、適合確認後にDiscoveryで範囲を検証します。書面の成果物は初回相談とは別です。", href: "/services/snapshot", action: "開始プランを確認" },
     { title: "課題は明確、実装したい", body: "業務、データ、責任者、受入条件を合意してからAI・CRM・自動化を見積もります。", href: "/ai-consulting", action: "実装と受入を確認" },
@@ -164,14 +164,14 @@ const JA: SiteExperience = {
   aboutIntro: "InnovateXP創業者、AIビジネス顧問。ITデリバリー経験14年。香港の中小企業で一つの業務を整理してからシステムや自動化を提案します。",
   aboutBoundary: "顧客への納品、コミュニティ登壇、紹介は異なる関係です。記録は実際の役割を示し、組織の推薦を意味しません。顧客成果は許可と限界の明記を前提に公開します。",
   speakingTitle: "公開活動と実務経験", speakingIntro: "日付、テーマ、実際の役割を示します。プロジェクト紹介を基調講演や顧客案件と呼びません。", profile: "LarryのLinkedIn",
-  bookingNotes: ["初回オンライン業務診断は無料の30分相談です。Snapshot、Discovery、実装は別途範囲を確認する有料サービスです。", "匿名化した問い合わせ、見積もり、引き継ぎ例を一つ用意してください。顧客の個人情報、パスワード、機密資料は送らないでください。", "予約成功後に確認とカレンダー情報をご確認ください。変更・取消は連絡用メールでご相談ください。"],
+  bookingNotes: ["初回オンライン業務診断は相談です。Snapshot、Discovery、実装は別途範囲を確認する有料サービスです。", "匿名化した問い合わせ、見積もり、引き継ぎ例を一つ用意してください。顧客の個人情報、パスワード、機密資料は送らないでください。", "予約成功後に確認とカレンダー情報をご確認ください。変更・取消は連絡用メールでご相談ください。"],
 };
 
 const DE: SiteExperience = {
   headline: "KI-Beratung für Hongkongs KMU. Erst der Ablauf, dann KI.",
   introduction: "InnovateXP hilft Teams mit 3–30 Personen, WhatsApp-Anfragen, Tabellen, Angebote und Übergaben zu ordnen. Wir klären einen stockenden Ablauf, seine Verantwortung und den nächsten Schritt. Erst danach entscheiden wir über KI, CRM oder Automatisierung. Reichen vorhandene Werkzeuge, sagen wir das.",
   cases: "Echte Kundenprojekte ansehen", servicesTitle: "Diagnose, Umsetzung oder Wartung?",
-  servicesIntro: "Wählen Sie nach Ihrer Situation. Ein kostenloses 30-Minuten-Gespräch kommt vor jedem kostenpflichtigen Auftrag. Ein neues System ist nicht automatisch die Antwort.",
+  servicesIntro: "Wählen Sie nach Ihrer Situation. Ein Beratungsgespräch kommt vor jedem kostenpflichtigen Auftrag. Ein neues System ist nicht automatisch die Antwort.",
   serviceChoices: [
     { title: "Der erste Verbesserungsbedarf ist unklar", body: "Ein Snapshot klärt einen Ablauf; eine qualifizierte Discovery prüft einen größeren Umfang. Schriftliche Ergebnisse sind vom Erstgespräch getrennt.", href: "/services/snapshot", action: "Einstiege vergleichen" },
     { title: "Das Problem ist klar, die Umsetzung fehlt", body: "Ablauf, Daten, Verantwortung und Abnahmefälle werden vereinbart, bevor wir KI, CRM oder Automatisierung anbieten.", href: "/ai-consulting", action: "Umsetzung und Abnahme ansehen" },
@@ -195,7 +195,7 @@ const DE: SiteExperience = {
   aboutIntro: "Gründer von InnovateXP und KI-Unternehmensberater mit 14 Jahren IT-Delivery-Erfahrung. Ich helfe Hongkonger KMU, zuerst einen Ablauf zu klären und erst dann Systeme oder Automatisierung zu wählen.",
   aboutBoundary: "Kundenarbeit, Community-Vorträge und Empfehlungen sind unterschiedliche Beziehungen. Die Einträge beschreiben Rollen, keine institutionelle Billigung. Kundenergebnisse erscheinen nur mit Erlaubnis und klaren Grenzen.",
   speakingTitle: "Öffentliche Beiträge und Projekterfahrung", speakingIntro: "Datierte Einträge benennen Thema und tatsächliche Rolle. Eine Projektvorstellung ist keine Keynote und kein Kundenauftrag.", profile: "Larrys LinkedIn-Profil",
-  bookingNotes: ["Die erste Online-Ablaufdiagnose ist ein kostenloses 30-Minuten-Gespräch. Snapshot, Discovery und Umsetzung sind separate kostenpflichtige Leistungen mit vereinbartem Umfang.", "Bringen Sie ein anonymisiertes Beispiel einer Anfrage, eines Angebots oder einer Übergabe mit. Keine Kundenidentitäten, Passwörter oder vertraulichen Dokumente hochladen.", "Prüfen Sie nach erfolgreicher Buchung die Bestätigung und Kalenderangaben. Änderungen und Absagen können Sie per Kontakt-E-Mail anfragen."],
+  bookingNotes: ["Die erste Online-Ablaufdiagnose ist ein Beratungsgespräch. Snapshot, Discovery und Umsetzung sind separate kostenpflichtige Leistungen mit vereinbartem Umfang.", "Bringen Sie ein anonymisiertes Beispiel einer Anfrage, eines Angebots oder einer Übergabe mit. Keine Kundenidentitäten, Passwörter oder vertraulichen Dokumente hochladen.", "Prüfen Sie nach erfolgreicher Buchung die Bestätigung und Kalenderangaben. Änderungen und Absagen können Sie per Kontakt-E-Mail anfragen."],
 };
 
 const COPY: Record<AppLocale, SiteExperience> = { en: EN, "zh-hk": ZH, "zh-tw": ZH_TW, ja: JA, de: DE };

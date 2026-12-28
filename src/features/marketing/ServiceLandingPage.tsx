@@ -3,6 +3,7 @@ import { SitePageShell } from "@/components/SitePageShell";
 import { SERVICE_DECISION_COPY } from "@/content/service-decision-copy";
 import type { AppLocale } from "@/lib/i18n-routing";
 import type { ServicePageContent } from "@/types/marketing";
+import { PartnerCredential, SalesEnablement } from "@/components/SalesEnablement";
 
 const LABELS: Record<AppLocale, { painPoints: string; outcomes: string; modules: string; pricing: string; proof: string; related: string }> = {
   en: { painPoints: "Problems to address", outcomes: "Changes to evaluate", modules: "Example modules", pricing: "Pricing and programme options", proof: "Experience and evidence", related: "Related services" },
@@ -40,11 +41,13 @@ export function ServiceLandingPage({ locale, content }: { locale: AppLocale; con
     <SitePageShell title={content.title} actionLabel={content.cta.label} actionHref={localizedHref(locale, content.cta.href)}>
       <p className="text-xs font-semibold uppercase tracking-widest text-[#8b6b43]">{content.eyebrow}</p>
       <p className="mt-4 max-w-3xl text-xl leading-9" data-geo-answer>{content.intro}</p>
+      {content.slug === "ai-training" ? <PartnerCredential locale={locale} /> : null}
       <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
         <Link href={localizedHref(locale, content.cta.href)} className="inline-flex min-h-11 items-center bg-[#251f19] px-6 py-3 text-[#fffdfa]">{content.cta.label}</Link>
         <Link href={`/${locale}/case-studies`} className="inline-flex min-h-11 items-center underline underline-offset-4">{decision.cases}</Link>
       </div>
       <p className="mt-4 max-w-3xl text-sm leading-7 text-[#51483d]">{content.cta.note}</p>
+      {content.slug === "ai-training" ? <section className={sectionClass}><SalesEnablement locale={locale} workshop /></section> : null}
       <div className={`${sectionClass} grid gap-10 md:grid-cols-2`}>
         <BulletSection title={decision.fit} items={content.audience} />
         <BulletSection title={decision.deliverables} items={content.deliverables} />

@@ -1,6 +1,6 @@
 /**
  * Single source for public conversion CTAs.
- * Primary: book a 30-min Business Workflow Diagnosis.
+ * Primary: book a consultation.
  * Secondary (once on homepage): WhatsApp via /api/whatsapp.
  */
 import { withLocale, type AppLocale } from "@/lib/i18n-routing";
@@ -10,8 +10,8 @@ import { uiStrings } from "@/content/ui-strings";
 /** Locale-agnostic booking path. */
 export const BOOKING_PATH = "/bookme" as const;
 
-export const PRIMARY_CTA_LABEL_ZH = "預約 30 分鐘業務聽診";
-export const PRIMARY_CTA_LABEL_EN = "Book a 30-min diagnosis";
+export const PRIMARY_CTA_LABEL_ZH = "查詢 AI 顧問服務";
+export const PRIMARY_CTA_LABEL_EN = "Enquire about AI consulting";
 export const SECONDARY_WHATSAPP_LABEL_ZH = "WhatsApp 直接問";
 export const SECONDARY_WHATSAPP_LABEL_EN = "Ask on WhatsApp";
 
@@ -39,9 +39,9 @@ export function primaryCtaLabel(locale: AppLocale): string {
   const labels: Record<AppLocale, string> = {
     en: PRIMARY_CTA_LABEL_EN,
     "zh-hk": PRIMARY_CTA_LABEL_ZH,
-    "zh-tw": "預約 30 分鐘業務診斷",
-    ja: "30分の業務診断を予約",
-    de: "30-Minuten-Diagnose buchen",
+    "zh-tw": "查詢 AI 顧問服務",
+    ja: "AIコンサルティングのご相談",
+    de: "KI-Beratung anfragen",
   };
   return labels[locale];
 }

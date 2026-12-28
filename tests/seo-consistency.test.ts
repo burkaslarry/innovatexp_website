@@ -184,13 +184,12 @@ test("sitemap preserves public page URLs and uses known catalog dates, not build
   assert.ok(!sitemap.some((item) => item.url.endsWith(".txt")));
 });
 
-test("the shared PDPO CTA duration is 30 minutes in all five locales", () => {
-  const durations: Record<AppLocale, RegExp> = { en: /30-minute/, "zh-hk": /30 分鐘/, "zh-tw": /30 分鐘/, ja: /30分/, de: /30-minütige/ };
+test("the shared PDPO CTA invites enquiries without the withdrawn timed offer", () => {
   for (const slug of ["pdpo-six-principles-before-ai", "staff-chatgpt-and-pdpo"]) {
     const post = PDPO_BLOG_SERIES.find((item) => item.slug === slug);
     assert.ok(post);
     for (const locale of LOCALES) {
-      assert.match(post.locales[locale].cta, durations[locale]);
+      assert.ok(post.locales[locale].cta.trim());
       assert.doesNotMatch(post.locales[locale].cta, /1-hour|1 小時|1時間|einstündige/);
     }
   }

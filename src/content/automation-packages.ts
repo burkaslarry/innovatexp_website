@@ -473,7 +473,7 @@ const en: Copy = {
   faqs: [
     {
       question: "Do we need to buy a new system first?",
-      answer: "Usually no. Fix ownership and follow-up rhythm first. Book a 30-min diagnosis — I’ll say if you shouldn’t buy.",
+      answer: "Usually no. Fix ownership and follow-up rhythm first. Book a consultation — I’ll say if you shouldn’t buy.",
     },
     {
       question: "Must we replace our current tools?",
@@ -595,7 +595,7 @@ const en: Copy = {
   resultLabels: {
     diagnosis_first: {
       title: "Recommendation: diagnose first",
-      body: "Ownership or scope is unclear. Book a 30-min diagnosis before installing automation.",
+      body: "Ownership or scope is unclear. Book a consultation before installing automation.",
     },
     lite: {
       title: "Recommendation: Process Cleanup Lite (or a 14-day trial)",

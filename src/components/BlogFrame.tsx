@@ -1,6 +1,7 @@
 "use client";
 
 import type { ReactNode } from "react";
+import { AtelierWebsiteLink } from "@/components/AtelierWebsiteLink";
 import Header from "@/app/components/Header";
 import { useLanguage } from "@/app/LanguageContext";
 import { BLOG_CHROME } from "@/content/blog-chrome";
@@ -37,6 +38,7 @@ export function BlogFrame({ children }: { children: ReactNode }) {
           <a href={HOMEPAGE_PLACEHOLDERS.threadsUrl} rel="me noopener noreferrer" target="_blank">Threads</a>
           <a href={HOMEPAGE_PLACEHOLDERS.linkedinUrl} rel="me noopener noreferrer" target="_blank">LinkedIn</a>
           <a href={loc("/privacy-policy")}>{content.footer.privacy}</a>
+          <AtelierWebsiteLink />
         </div>
       </footer>
     </div>

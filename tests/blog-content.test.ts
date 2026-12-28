@@ -59,8 +59,9 @@ test("insight articles cover all five nonempty pillars in all five locales", () 
       assert.ok(copy.sections.every((section) => section.heading.length > 3 && section.paragraphs.join(" ").length >= 80));
       assert.ok(copy.limitations.length > 45);
       assert.ok(copy.sources.length > 0 && copy.relatedServices.length > 0 && copy.relatedCases.length > 0);
-      assert.match(copy.cta, /30/);
-      assert.match(BLOG_CHROME[locale].book, /30/);
+      assert.ok(copy.cta.trim());
+      assert.ok(BLOG_CHROME[locale].book.trim());
+      assert.doesNotMatch(copy.cta, /免費|free 30/i);
       assert.doesNotMatch(JSON.stringify(copy), /TODO|TBD|lorem ipsum|\b4D\b|待補|稍後補充/i);
     }
   }

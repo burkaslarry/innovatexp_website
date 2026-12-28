@@ -9,16 +9,16 @@
     "cases": "案例",
     "about": "為什麼選我",
     "faq": "常見問題",
-    "cta": "預約 30 分鐘業務聽診",
+    "cta": "預約 服務諮詢",
     "products": "產品",
     "partnership": "合作夥伴"
   },
   "hero": {
     "eyebrow": "香港 AI 顧問 Larry Lo｜InnovateXP",
     "title": "香港 AI 顧問／AI 顧問公司：先診斷一條流程",
-    "description": "找香港 AI 顧問或 AI 顧問公司？InnovateXP 協助 3–30 人中小企業先釐清查詢、報價或交接漏洞，再決定 Snapshot、Discovery 或暫不購買系統。免費 30 分鐘由 bookme 開始。",
+    "description": "找香港 AI 顧問或 AI 顧問公司？InnovateXP 協助 3–30 人中小企業先釐清查詢、報價或交接漏洞，再決定 Snapshot、Discovery 或暫不購買系統。服務諮詢由 bookme 開始。",
     "fitAudience": "適合培訓中心、健身／工作室、商會會員、專業服務與餐飲零售。若要 AI 顧問而不是一開始購買系統，可由業務診斷開始。",
-    "primaryCta": "預約 30 分鐘業務聽診",
+    "primaryCta": "預約 服務諮詢",
     "secondaryCta": "WhatsApp 直接問",
     "trustPoints": [
       "14 年大企業經驗",
@@ -273,9 +273,9 @@
     ]
   },
   "finalCta": {
-    "title": "而家預約 30 分鐘業務聽診",
+    "title": "而家預約 服務諮詢",
     "body": "帶您最亂的那條線來。聽完再講下一步——落地、陪跑，或直接說您暫時不必買系統。",
-    "primary": "預約 30 分鐘業務聽診",
+    "primary": "預約 服務諮詢",
     "secondary": ""
   },
   "partnership": {
@@ -519,7 +519,7 @@
       },
       {
         "question": "點樣預約 Larry Lo／InnovateXP？",
-        "answer": "撳「預約 30 分鐘業務聽診」揀時段，或 WhatsApp 直接問。會確認你嘅行業、最亂嘅一條流程，同預期結果。"
+        "answer": "撳「預約 服務諮詢」揀時段，或 WhatsApp 直接問。會確認你嘅行業、最亂嘅一條流程，同預期結果。"
       },
       {
         "question": "InnovateXP 有邊啲合作夥伴？",

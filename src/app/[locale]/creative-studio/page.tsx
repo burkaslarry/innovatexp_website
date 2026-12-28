@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Coffee, Grid3x3 } from "lucide-react";
+import { Coffee, Grid3x3, ExternalLink } from "lucide-react";
 import { BackToHomeControl } from "@/components/BackToHomeControl";
 import { creativeStudioSeo } from "@/content/page-seo";
 import { localeAlternates } from "@/lib/alternate-metadata";
@@ -84,6 +84,26 @@ export default async function CreativeStudioPage({
             </span>
           </Link>
         ))}
+      </section>
+      <section className="mt-10" aria-labelledby="external-websites-title">
+        <h2 id="external-websites-title" className="mb-5 text-2xl font-bold">
+          {zh ? "網站連結" : "Website links"}
+        </h2>
+        <a
+          href={`/${loc}/creative-studio/atelier`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="ixp-card group flex flex-col p-6 transition hover:-translate-y-0.5 hover:border-brand-primary"
+        >
+          <ExternalLink className="h-8 w-8 text-brand-primary" aria-hidden />
+          <h3 className="mt-4 text-xl font-bold text-[color:var(--heading-foreground)]">Atelier A+A partnership</h3>
+          <p className="mt-2 text-sm leading-7 text-[color:var(--text-secondary)]">
+            {zh ? "瀏覽 Atelier A+A partnership 聯絡頁。" : "View the Atelier A+A partnership contact page."}
+          </p>
+          <span className="mt-4 text-sm font-semibold text-brand-primary">
+            {zh ? "瀏覽網站（另開分頁）↗" : "Visit website (opens in a new tab) ↗"}
+          </span>
+        </a>
       </section>
     </main>
   );

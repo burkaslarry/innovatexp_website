@@ -86,7 +86,7 @@ const zh: BniPowerTeamCopy = {
   powerTeamHint: "按唔同目標市場，建議 5 個可組建嘅團隊例子。",
   collaborateBadge: "可與 InnovateXP 合作",
   collaborateDefaultNote: "呢個方向同 InnovateXP 嘅 AI／流程落地服務有關，可以一齊服務共同客戶。",
-  bookCta: "預約 30 分鐘診斷",
+  bookCta: "預約 服務諮詢",
   whatsappCta: "WhatsApp 傾合作",
   cardEyebrow: "BNI 閃卡工具",
   cardTitle: "引薦我的業務：一鍵搵上下游 Power Team",
@@ -126,7 +126,7 @@ const en: BniPowerTeamCopy = {
   collaborateBadge: "Collaborate with InnovateXP",
   collaborateDefaultNote:
     "This direction overlaps InnovateXP’s AI / workflow delivery services — a natural collaboration for shared clients.",
-  bookCta: "Book a 30-min diagnosis",
+  bookCta: "Book a consultation",
   whatsappCta: "WhatsApp about partnership",
   cardEyebrow: "BNI flash-card tool",
   cardTitle: "Refer my business: map your Power Team in one step",

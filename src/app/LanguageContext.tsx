@@ -33,7 +33,7 @@ export const translations = {
       'Main path: Discovery Sprint → Premium Accelerator. Quick-cash tools (EventXP, SmartSales, AccountXP, Website) are lead-ins — not a substitute for high-value delivery.',
     'hero.cta': 'Contact Us',
     'hero.book_meeting': 'See Sprint & Accelerator pricing',
-    'hero.case_studies': 'Book a 30-minute review',
+    'hero.case_studies': 'Book a consultation',
     'hero.badge.experience': 'Founder-led AI Business Consultancy',
     'hero.badge.language': 'Cantonese / English',
     'hero.bottom_tagline': 'Sprint filters fit. Tools open the door. Systems land when proven.',
@@ -100,7 +100,7 @@ export const translations = {
     'aiconsulting.who.more': 'See who this is for (expand)',
     
     // Bookme Page
-    'bookme.title': 'Book a 30-minute Business Workflow Diagnosis',
+    'bookme.title': 'Book a consultation',
     'bookme.subtitle': 'A practical AI Business Upgrade review — pick one workflow, clarify the bottleneck, and decide the next step before quoting any system.',
     'bookme.header.title': 'InnovateXP Limited',
     'bookme.header.subtitle': 'AI Business Consultancy',
@@ -112,7 +112,7 @@ export const translations = {
     'bookme.whatsapp.button': 'Open WhatsApp to Send',
     'bookme.whatsapp.later': 'Later',
     'bookme.wizard.prompt':
-      'Complete the workflow diagnosis above. On the last step you can book a 30-minute review — no product quote is generated before the workflow is understood.',
+      'Complete the workflow diagnosis above. On the last step you can book a consultation — no product quote is generated before the workflow is understood.',
     'bookme.error.title': 'Please fill in all required fields and select date and time.',
     'bookme.error.email': 'Please enter a valid email address.',
     'bookme.error.slots': 'Unable to fetch available time slots',
@@ -317,7 +317,7 @@ export const translations = {
       'This check does not ask for customer records, financial details, or operational secrets.',
     'wizard.hook.q0.body':
       'Rather talk than tap? Book 30 minutes and we will pick one workflow worth improving first.',
-    'wizard.hook.q0.cta': 'Book a 30-minute Workflow Review',
+    'wizard.hook.q0.cta': 'Book a consultation',
     'wizard.hook.smartsales.body':
       'If sales follow-up is messy, we will first map ownership, timing, and KPI before recommending any CRM.',
     'wizard.hook.smartsales.cta': 'Book workflow review',
@@ -506,11 +506,11 @@ export const translations = {
     'wizard.plan.bundle_custom': 'Workflow Prioritisation Review',
     'wizard.plan.eventxp_enterprise': '30-day Discovery Sprint',
     'wizard.plan.eventxp_ai_growth': '30-day Discovery Sprint',
-    'wizard.plan.eventxp_professional': '30-minute Workflow Review',
+    'wizard.plan.eventxp_professional': 'consultation',
     'wizard.plan.smartsales_team_custom': 'AI Upgrade Accelerator',
     'wizard.plan.smartsales_pro_setup': '30-day Discovery Sprint',
     'wizard.plan.smartsales_pro': 'AI Upgrade Foundation',
-    'wizard.plan.smartsales_starter': '30-minute Workflow Review',
+    'wizard.plan.smartsales_starter': 'consultation',
     'wizard.plan.consulting_bootcamp': 'Practical AI Team Training',
     'wizard.plan.consulting_agent': '30-day Discovery Sprint',
     'wizard.plan.consulting_full': 'AI Upgrade Accelerator',
@@ -520,9 +520,9 @@ export const translations = {
     'wizard.plan.consulting_accelerator': '6-month Accelerator',
     'wizard.plan.consulting_partnership': '12-month Partnership',
     'wizard.range.custom': 'Scope after review',
-    'wizard.range.hkd_2480_mo': 'Start with a 30-minute review',
+    'wizard.range.hkd_2480_mo': 'Start with a consultation',
     'wizard.range.hkd_2880_mo': 'EventXP trial HKD $4,000',
-    'wizard.range.hkd_2800_mo': 'Start with a 30-minute review',
+    'wizard.range.hkd_2800_mo': 'Start with a consultation',
     'wizard.range.hkd_4800_mo': 'Foundation program from HKD $29,800',
     'wizard.range.hkd_4800_15000': 'AI Discovery Sprint — quoted after diagnosis',
     'wizard.range.from_6800': 'AI Discovery Sprint — quoted after diagnosis',
@@ -538,7 +538,7 @@ export const translations = {
     'wizard.rationale.eventxp_integration': 'Integration questions should be scoped only after the operating flow is clear.',
     'wizard.rationale.eventxp_ai_outcome': 'Follow-up outcomes were selected, so SOP, ownership, and KPI should be clarified first.',
     'wizard.rationale.eventxp_professional_fit':
-      'Based on your answers, a 30-minute review is the right first step before quoting a product.',
+      'Based on your answers, a consultation is the right first step before quoting a product.',
     'wizard.rationale.smartsales_large_team':
       'Larger teams need adoption governance, ownership, and checkpoint rhythm.',
     'wizard.rationale.smartsales_migration':
@@ -991,7 +991,7 @@ export const translations = {
     'hero.description': '主線：Discovery Sprint → Premium Accelerator。EventXP／SmartSales／AccountXP／Website 係引流入場，唔取代高價值陪跑。',
     'hero.cta': '聯絡我們',
     'hero.book_meeting': '睇 Sprint／Accelerator 定價',
-    'hero.case_studies': '預約 30 分鐘診斷',
+    'hero.case_studies': '預約 服務諮詢',
     'hero.badge.experience': '創辦人主導｜AI 商業顧問',
     'hero.badge.language': '廣東話／英文',
     'hero.bottom_tagline': 'Sprint 過濾適合客；工具開門；系統經驗證先落地。',

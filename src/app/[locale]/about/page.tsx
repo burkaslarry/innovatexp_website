@@ -15,8 +15,8 @@ export async function generateMetadata({
   return {
     title: zh ? "關於 Larry Lo｜InnovateXP" : "About Larry Lo | InnovateXP",
     description: zh
-      ? "AI 商業顧問 Larry Lo／InnovateXP：14 年大企業經驗，先執順流程再落地 AI，保留人嘅溫度。"
-      : "AI Business Consultant Larry Lo / InnovateXP: 14 years enterprise experience. Fix the workflow first, then land AI — with human warmth.",
+      ? "香港 AI 顧問 Larry Lo／InnovateXP：14 年 IT 交付經驗，技術集中 Sales Funnel、FAQ Design、Chatbot 與 GEO。InnovateXP 為 HKPC Digital DIY 平台技術夥伴之一。"
+      : "Larry Lo, Hong Kong AI consultant: 14 years in IT delivery. Technical focus: Sales Funnel, FAQ Design, Chatbot and GEO. InnovateXP is an HKPC Digital DIY platform technology partner.",
     alternates: localeAlternates(locale, "/about"),
   };
 }

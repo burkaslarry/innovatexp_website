@@ -21,8 +21,8 @@ export async function generateMetadata({
       ? "業務聽診前小問卷｜約2分鐘｜InnovateXP"
       : "Pre-diagnosis Mini Questionnaire | ~2 min | InnovateXP",
     description: zh
-      ? "免費業務聽診前小問卷：帶你最亂嗰條線嚟，篩合資格同上下文。聽完先講下一步——落地、陪跑，定係直講你暫時唔使買系統。再預約 30 分鐘聽診。"
-      : "Free pre-diagnosis mini form: bring your messiest workflow, qualify fit, and share context. After the call we say land, co-run, or don’t buy a system yet. Then book a 30-min diagnosis.",
+      ? "免費業務聽診前小問卷：帶你最亂嗰條線嚟，篩合資格同上下文。聽完先講下一步——落地、陪跑，定係直講你暫時唔使買系統。再預約 服務諮詢。"
+      : "Free pre-diagnosis mini form: bring your messiest workflow, qualify fit, and share context. After the call we say land, co-run, or don’t buy a system yet. Then book a consultation.",
     alternates: localeAlternates(locale, "/ai-consultation-questionnaire"),
   };
 }
@@ -38,8 +38,8 @@ export default async function AiConsultationQuestionnairePage({
   const zh = localeUsesChineseCopy(loc);
   const whatsappHref = buildWhatsAppHref(
     zh
-      ? "你好，我填完業務聽診前小問卷，想預約 30 分鐘業務聽診。"
-      : "Hi — I completed the pre-diagnosis questionnaire and would like to book a 30-minute Business Workflow Diagnosis.",
+      ? "你好，我填完業務聽診前小問卷，想預約 服務諮詢。"
+      : "Hi — I completed the pre-diagnosis questionnaire and would like to book a consultation.",
   );
 
   return (
@@ -49,8 +49,8 @@ export default async function AiConsultationQuestionnairePage({
         <section className="mb-8 space-y-4 border-t border-[#c8bba9] pt-8 text-base leading-8 text-[#51483d]">
           <p>
             {zh
-              ? "呢份問卷係 30 分鐘業務聽診嘅入口：篩合資格、收集夠用嘅上下文，又唔硬推產品。填完可以即刻揀時間。"
-              : "This form is the entry to a 30-minute Business Workflow Diagnosis: qualify fit, collect enough context, and never hard-sell a product. After submit you can pick a time."}
+              ? "呢份問卷係 服務諮詢嘅入口：篩合資格、收集夠用嘅上下文，又唔硬推產品。填完可以即刻揀時間。"
+              : "This form is the entry to a consultation: qualify fit, collect enough context, and never hard-sell a product. After submit you can pick a time."}
           </p>
           <nav aria-label={zh ? "相關連結" : "Related links"} className="flex flex-wrap gap-3 text-sm font-semibold">
             <Link href={`/${loc}/`} className="inline-flex min-h-11 items-center py-2 text-[#6f5436] underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#6f5436]">

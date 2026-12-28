@@ -4,10 +4,10 @@ import { LOCALES, type AppLocale } from "@/lib/i18n-routing";
 
 const PUBLISHED = "2026-11-09";
 const CTA: Record<AppLocale, string> = {
-  "zh-hk": "帶一個匿名流程例子，預約 30 分鐘業務聽診，先確認問題、負責人同下一步，唔使先揀軟件。",
-  "zh-tw": "帶一個匿名流程範例，預約 30 分鐘業務診斷，先確認問題、負責人與下一步，不必先選軟體。",
-  en: "Bring one anonymised workflow example to a 30-minute business diagnosis. Identify the problem, owner and next step before choosing software.",
-  ja: "匿名化した業務例を1件用意して、30分の業務診断をご予約ください。ソフトを選ぶ前に、課題・担当者・次の一歩を整理します。",
+  "zh-hk": "帶一個匿名流程例子，預約 服務諮詢，先確認問題、負責人同下一步，唔使先揀軟件。",
+  "zh-tw": "帶一個匿名流程範例，預約 服務諮詢，先確認問題、負責人與下一步，不必先選軟體。",
+  en: "Bring one anonymised workflow example to a consultation. Identify the problem, owner and next step before choosing software.",
+  ja: "匿名化した業務例を1件用意して、相談をご予約ください。ソフトを選ぶ前に、課題・担当者・次の一歩を整理します。",
   de: "Bringen Sie einen anonymisierten Ablauf zur 30-minütigen Geschäftsdiagnose mit. Klären Sie Problem, Verantwortung und nächsten Schritt, bevor Sie Software auswählen.",
 };
 
@@ -121,7 +121,7 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       sections: [
         section("Snapshot 適合未睇清阻力嘅團隊", "Snapshot 聚焦一條流程，包含 60–90 分鐘訪談、一頁準備度評分、三個主要阻力，同是否進入 Discovery 嘅建議。準備匿名例子、目前工具同最易卡住嘅交接；唔需要先提交客戶名單或財務明細。", "佢唔包括 SOP 製作、原型、開發、系統實施、培訓或持續支援。付款後確認訪談時間，訪談前確認書面交付日期，唔好將評估當成已買到自動化。"),
         section("Discovery 要有可以驗收嘅工作範圍", "如果已知某條流程反覆漏跟或重複輸入，列明起點、終點、負責人、資料來源同成功條件，再確認 Discovery 範圍。分清診斷、流程設計、試點同後續正式建置；接駁、開發及維護唔應默認無限包括。", `10 人或以下參考價係 ${price(PRICING.consultancy.discoverySprint30Day, "zh-hk")}，11–30 人係 ${price(PRICING.consultancy.discoveryWorkshop11To30, "zh-hk")}；更大團隊或額外流程要另定範圍。`),
-        section("先問三條問題，再決定付款", "我哋知唔知最痛係邊一步？有冇一位可以拍板嘅流程負責人？可唔可以用匿名樣本講清楚完成標準？未答到，先用 30 分鐘業務聽診釐清；唔使為咗揀方案而先揀軟件。", `符合條件而且喺 14 日內升級，可以補 ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "zh-hk")} 至 10 人或以下 Discovery。先核對購買條款同適用範圍，唔好將呢個安排套用到所有團隊規模。`),
+        section("先問三條問題，再決定付款", "我哋知唔知最痛係邊一步？有冇一位可以拍板嘅流程負責人？可唔可以用匿名樣本講清楚完成標準？未答到，先用 服務諮詢釐清；唔使為咗揀方案而先揀軟件。", `符合條件而且喺 14 日內升級，可以補 ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "zh-hk")} 至 10 人或以下 Discovery。先核對購買條款同適用範圍，唔好將呢個安排套用到所有團隊規模。`),
       ],
       limitations: "以上係公開範圍嘅比較，唔係個別項目報價或交付保證。資料準備、接駁權限、團隊規模同新增需求都可能改變排期及費用。",
       faqs: [{ question: "一定要先買 Snapshot 嗎？", answer: "唔一定。如果問題、負責人同範圍已清楚，可以先評估 Discovery 適配；仍需確認書面範圍，唔係自動直接開工。" }],
@@ -134,7 +134,7 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       sections: [
         section("Snapshot 用來釐清阻力", "聚焦一條流程，包含 60–90 分鐘訪談、一頁準備度評分、三個主要阻力與是否進入 Discovery 的建議。準備匿名範例、現有工具和卡住的交接即可，不要提交客戶名單或財務明細。", "不包括 SOP 製作、原型、開發、實施、培訓或持續支援。付款後確認訪談時間，訪談前確認書面交付日期；購買評估並不等於購買自動化系統。"),
         section("Discovery 需要可驗收的範圍", "若已知某條流程反覆漏追蹤或重複輸入，請列出起點、終點、負責人、資料來源和成功條件。確認診斷、流程設計、試點及後續正式建置的界線，不能假設整合、開發與維護無限包含。", `10 人以下（含 10 人）參考價 ${price(PRICING.consultancy.discoverySprint30Day, "zh-tw")}；11–30 人 ${price(PRICING.consultancy.discoveryWorkshop11To30, "zh-tw")}。更大團隊或額外流程須另訂範圍。`),
-        section("付款前先回答三個問題", "最痛的是哪一步？誰能對流程拍板？能否以匿名樣本說明完成標準？還無法回答，就先透過 30 分鐘業務診斷整理，不必為了選方案而先選軟體。", `符合條件且於 14 日內升級，可補 ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "zh-tw")} 至 10 人以下（含 10 人）Discovery。請核對購買條款，不要直接套用到所有團隊規模。`),
+        section("付款前先回答三個問題", "最痛的是哪一步？誰能對流程拍板？能否以匿名樣本說明完成標準？還無法回答，就先透過 服務諮詢整理，不必為了選方案而先選軟體。", `符合條件且於 14 日內升級，可補 ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "zh-tw")} 至 10 人以下（含 10 人）Discovery。請核對購買條款，不要直接套用到所有團隊規模。`),
       ],
       limitations: "本文比較公開範圍，不是個別專案報價或交付保證。資料準備、權限、團隊規模與新增需求可能影響費用及時程。",
       faqs: [{ question: "必須先購買 Snapshot 嗎？", answer: "不必。如果問題、負責人與範圍已明確，可以先評估 Discovery 適配，但仍須確認書面範圍。" }],
@@ -143,11 +143,11 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       title: "Snapshot or Discovery: which starting point fits?",
       excerpt: "Snapshot clarifies the problem. Discovery needs an agreed workflow and acceptance scope. They are different purchases.",
       directAnswer: `Consider a ${price(PRICING.quickCash.aiReadinessAssessment, "en")} Snapshot if the problem is still unclear. Evaluate Discovery when you have a workflow owner, examples and an improvement goal: ${price(PRICING.consultancy.discoverySprint30Day, "en")} for up to 10 people, or ${price(PRICING.consultancy.discoveryWorkshop11To30, "en")} for 11–30, subject to scope.`,
-      keyTakeaways: ["Snapshot is a written diagnosis, not implementation.", "Discovery requires agreed workflow ownership and acceptance.", "The introductory 30-minute diagnosis is not the paid Snapshot interview."],
+      keyTakeaways: ["Snapshot is a written diagnosis, not implementation.", "Discovery requires agreed workflow ownership and acceptance.", "The introductory consultation is not the paid Snapshot interview."],
       sections: [
         section("Use Snapshot to identify the blockers", "Snapshot covers one workflow: a 60–90-minute interview, a one-page readiness scorecard, three main blockers and a recommendation on whether to proceed to Discovery. Bring an anonymised example, current tools and the handover that stalls. Do not submit customer lists or financial records.", "SOP production, prototypes, development, implementation, training and ongoing support are excluded. Agree the interview after payment and the written delivery date before the interview. Buying an assessment is not buying an automated system."),
         section("Give Discovery an acceptance boundary", "If a workflow repeatedly loses follow-ups or duplicates entry, identify its start, end, owner, data sources and acceptance criteria. Confirm what diagnosis, process design, pilot work and subsequent production setup actually include. Do not assume integrations, development or maintenance are unlimited.", `The reference price is ${price(PRICING.consultancy.discoverySprint30Day, "en")} for up to 10 people and ${price(PRICING.consultancy.discoveryWorkshop11To30, "en")} for 11–30. Larger teams and additional workflows need separate scoping.`),
-        section("Answer three questions before paying", "Which step hurts most? Who can approve a change? Can an anonymised sample demonstrate an acceptable result? If these are unclear, begin with a 30-minute business diagnosis rather than choosing software to justify a package.", `An eligible upgrade within 14 days adds ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "en")} to reach Discovery for up to 10 people. Check purchase terms and eligibility; this arrangement does not automatically apply to every team size.`),
+        section("Answer three questions before paying", "Which step hurts most? Who can approve a change? Can an anonymised sample demonstrate an acceptable result? If these are unclear, begin with a consultation rather than choosing software to justify a package.", `An eligible upgrade within 14 days adds ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "en")} to reach Discovery for up to 10 people. Check purchase terms and eligibility; this arrangement does not automatically apply to every team size.`),
       ],
       limitations: "This compares public scopes, not an individual project quote or delivery guarantee. Data readiness, permissions, team size and added requirements can affect the price and schedule.",
       faqs: [{ question: "Must we buy Snapshot first?", answer: "No. If the problem, owner and boundary are already clear, assess Discovery directly. Fit and a written scope still need agreement before work starts." }],
@@ -156,11 +156,11 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       title: "SnapshotとDiscovery、どちらから始めるべき？",
       excerpt: "Snapshotは課題の診断、Discoveryは合意した業務範囲を進めるための別のサービスです。",
       directAnswer: `課題が不明確なら ${price(PRICING.quickCash.aiReadinessAssessment, "ja")} のSnapshot、担当者・事例・改善目標が明確ならDiscoveryを検討します。Discoveryは10人以下 ${price(PRICING.consultancy.discoverySprint30Day, "ja")}、11〜30人 ${price(PRICING.consultancy.discoveryWorkshop11To30, "ja")} で、範囲の確認が必要です。`,
-      keyTakeaways: ["Snapshotは書面診断でありシステム実装ではない。", "Discoveryでは責任者と受け入れ条件を合意する。", "初回30分診断と有料Snapshotの面談は異なる。"],
+      keyTakeaways: ["Snapshotは書面診断でありシステム実装ではない。", "Discoveryでは責任者と受け入れ条件を合意する。", "初回相談と有料Snapshotの面談は異なる。"],
       sections: [
         section("Snapshotで障害を特定する", "一つの業務について60〜90分の面談を行い、1ページの準備度評価、主な障害3点、Discoveryに進むべきかの提案をまとめます。匿名例、使用中のツール、止まる引き継ぎを用意してください。顧客名簿や財務明細は送らないでください。", "SOP作成、試作、開発、実装、研修、継続支援は含みません。支払い後に面談を調整し、面談前に書面の納期を合意します。診断購入は自動化の完成を意味しません。"),
         section("Discoveryの受け入れ範囲を決める", "追客漏れや二重入力が続く業務なら、開始と終了、担当者、データ元、完成条件を記載します。診断、設計、試行、本番導入のどこまでを含むか確認し、連携・開発・保守が無制限に含まれるとは考えないでください。", `参考価格は10人以下 ${price(PRICING.consultancy.discoverySprint30Day, "ja")}、11〜30人 ${price(PRICING.consultancy.discoveryWorkshop11To30, "ja")}。人数や対象業務が増える場合は別途範囲を定めます。`),
-        section("支払い前の三つの質問", "最も困る工程はどこか、誰が変更を承認するか、匿名例で合格条件を説明できるか。答えが曖昧なら、まず30分の業務診断で整理します。プランを選ぶためにソフトを先に決める必要はありません。", `条件を満たす14日以内のアップグレードでは ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "ja")} を追加して10人以下のDiscoveryに進めます。購入条件を確認し、他の人数区分にも適用できると想定しないでください。`),
+        section("支払い前の三つの質問", "最も困る工程はどこか、誰が変更を承認するか、匿名例で合格条件を説明できるか。答えが曖昧なら、まず相談で整理します。プランを選ぶためにソフトを先に決める必要はありません。", `条件を満たす14日以内のアップグレードでは ${price(PRICING.quickCash.aiReadinessDiscoveryTopUp, "ja")} を追加して10人以下のDiscoveryに進めます。購入条件を確認し、他の人数区分にも適用できると想定しないでください。`),
       ],
       limitations: "公開範囲の比較であり、個別見積もりや納期保証ではありません。データ準備、権限、人数、追加要件によって費用と日程が変わります。",
       faqs: [{ question: "Snapshotは必須ですか？", answer: "いいえ。課題、担当者、範囲が明確なら直接Discoveryの適合性を確認できます。ただし開始前に書面の合意が必要です。" }],
@@ -169,7 +169,7 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       title: "Snapshot oder Discovery: Welcher Einstieg passt?",
       excerpt: "Snapshot klärt das Problem. Discovery setzt einen vereinbarten Ablauf und Abnahmekriterien voraus. Die Leistungen unterscheiden sich.",
       directAnswer: `Ist das Problem unklar, kommt ein Snapshot für ${price(PRICING.quickCash.aiReadinessAssessment, "de")} infrage. Mit Verantwortlichem, Beispielen und Verbesserungsziel lässt sich Discovery prüfen: ${price(PRICING.consultancy.discoverySprint30Day, "de")} bis 10 Personen, ${price(PRICING.consultancy.discoveryWorkshop11To30, "de")} für 11–30, jeweils nach Umfangsprüfung.`,
-      keyTakeaways: ["Snapshot ist eine schriftliche Diagnose, keine Implementierung.", "Discovery braucht Zuständigkeit und vereinbarte Abnahmekriterien.", "Die einführende 30-Minuten-Diagnose ist nicht das bezahlte Snapshot-Gespräch."],
+      keyTakeaways: ["Snapshot ist eine schriftliche Diagnose, keine Implementierung.", "Discovery braucht Zuständigkeit und vereinbarte Abnahmekriterien.", "Die einführende Beratung ist nicht das bezahlte Snapshot-Gespräch."],
       sections: [
         section("Mit Snapshot die Hindernisse klären", "Snapshot betrachtet einen Ablauf: ein Gespräch von 60–90 Minuten, eine einseitige Bereitschaftsbewertung, drei wesentliche Hindernisse und eine Empfehlung zu Discovery. Bringen Sie ein anonymisiertes Beispiel, vorhandene Werkzeuge und eine stockende Übergabe mit. Keine Kundenlisten oder Finanzunterlagen einreichen.", "SOP-Erstellung, Prototypen, Entwicklung, Implementierung, Schulung und laufender Support sind ausgeschlossen. Nach Zahlung wird das Gespräch vereinbart; dessen schriftlicher Liefertermin wird vorher abgestimmt. Eine Analyse ist kein fertiges Automatisierungssystem."),
         section("Discovery durch eine klare Abnahme begrenzen", "Bei wiederholt verlorenen Nachfassaktionen oder doppelter Eingabe halten Sie Anfang, Ende, Verantwortung, Datenquellen und Erfolgskriterien fest. Klären Sie die Grenzen zwischen Diagnose, Prozessgestaltung, Pilot und späterem Produktivaufbau. Integrationen, Entwicklung und Wartung sind nicht automatisch unbegrenzt enthalten.", `Der Richtpreis beträgt ${price(PRICING.consultancy.discoverySprint30Day, "de")} bis 10 Personen und ${price(PRICING.consultancy.discoveryWorkshop11To30, "de")} für 11–30. Größere Teams und weitere Abläufe werden gesondert abgegrenzt.`),
@@ -455,14 +455,14 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       directAnswer: "如果你係香港 3–30 人團隊，想搵 AI 顧問搞清 GEO／AEO／SEO，可以量度索引、曝光、點擊同有紀錄嘅 AI 抽查；唔可以保證排名或引用。先對齊服務頁同作者證據，再決定 Snapshot 或 Discovery；聯絡由 bookme 或／ai-consulting 開始。llms.txt 同 schema 唔係引用入場券。",
       keyTakeaways: ["先做好可抓取、可索引、有證據嘅正文，再談 GEO。", "抽查 AI 答案要記錄日期、問題、地區同來源。", "下一步係 Snapshot／Discovery 或 bookme，唔係保證上榜。"],
       sections: [
-        section("呢篇畀邊個、點開始", "適合已經有網站、想改善買家問題可見度，又唔想買「保證 AI 引用」嘅香港中小企。先核對／ai-consulting 服務範圍：一條流程、負責人、可量度基準。免費 30 分鐘聽診用 bookme；需要書面診斷先考慮 Snapshot，要規劃 30／60／90 日先考慮 Discovery。", "SEO 聚焦搜尋可見度；AEO 常用嚟描述易於回答問題嘅內容；GEO 常用嚟描述生成式答案入面嘅可見度。呢啲名稱唔係認證。主要答案、服務範圍、作者同來源要以 HTML 正文呈現。Google 官方指引話 AI 功能冇額外技術要求，唔需要特別 AI 檔案或 schema。"),
+        section("呢篇畀邊個、點開始", "適合已經有網站、想改善買家問題可見度，又唔想買「保證 AI 引用」嘅香港中小企。先核對／ai-consulting 服務範圍：一條流程、負責人、可量度基準。服務諮詢用 bookme；需要書面診斷先考慮 Snapshot，要規劃 30／60／90 日先考慮 Discovery。", "SEO 聚焦搜尋可見度；AEO 常用嚟描述易於回答問題嘅內容；GEO 常用嚟描述生成式答案入面嘅可見度。呢啲名稱唔係認證。主要答案、服務範圍、作者同來源要以 HTML 正文呈現。Google 官方指引話 AI 功能冇額外技術要求，唔需要特別 AI 檔案或 schema。"),
         section("一張可重複嘅量度表", "用 Search Console 記錄目標頁面、查詢、日期範圍、曝光同點擊，再用網站分析記錄有意義嘅查詢或預約。Google AI 功能流量包含喺 Web 搜尋報表，唔應將整份報表增長都歸因於 AI。改內容、活動宣傳同季節因素要一齊記低。", "AI 答案抽查固定一組有代表性問題，記錄日期、平台、地區、登入狀態、答案同可點擊來源。一次出現或冇出現只係觀察；不同版本、個人化同隨機性令抽查唔等於市場佔有率。"),
         section("FAQ、引用承諾同點聯絡", "截至本文修訂，Google 文件更新指出 FAQ 複合式搜尋結果由 2026 年 5 月 7 日停止出現。保留有用 FAQ 可以幫讀者，但唔應再用 FAQ rich results 作服務承諾。llms.txt 同 schema 可以整理真實頁面，但唔保證引用、排名或流量。", "驗收應寫可交付項目：正文修訂、來源核對、索引檢查同量度記錄。想帶一條真實流程傾，去 bookme；想對照顧問範圍，睇／ai-consulting。"),
       ],
       limitations: "搜尋同 AI 平台規則會改，量度可能受私隱設定、追蹤缺漏及樣本偏差影響。本文使用所列官方 Google 文件，唔代表其他 AI 平台採用相同報表或規則。",
       faqs: [
         { question: "加 schema 就會畀 AI 引用嗎？", answer: "唔會有呢個保證。只標示頁面上真實可見嘅內容；平台仍自行決定索引、展示同引用。" },
-        { question: "GEO 顧問點樣開始？", answer: "帶網站同三至五條買家問題，先做免費 30 分鐘聽診（bookme）。需要書面診斷先 Snapshot；需要 30／60／90 日計劃先 Discovery。" },
+        { question: "GEO 顧問點樣開始？", answer: "帶網站同三至五條買家問題，先做服務諮詢（bookme）。需要書面診斷先 Snapshot；需要 30／60／90 日計劃先 Discovery。" },
         { question: "可唔可以保證上 AI 答案？", answer: "唔可以。顧問交付係內容、量度同流程邊界，唔係排名或引用保證。" },
       ],
     },
@@ -472,14 +472,14 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       directAnswer: "若你是香港 3–30 人團隊，想找 AI 顧問釐清 GEO／AEO／SEO，可以量度索引、曝光、點擊與有紀錄的 AI 抽查；不能保證排名或引用。先對齊服務頁與作者證據，再決定 Snapshot 或 Discovery；聯絡由 bookme 或／ai-consulting 開始。llms.txt 與 schema 不是引用資格證明。",
       keyTakeaways: ["先提供可抓取、可索引且有證據的正文，再談 GEO。", "AI 抽查要記錄日期、問題、地區及來源。", "下一步是 Snapshot／Discovery 或 bookme，不是保證上榜。"],
       sections: [
-        section("這篇給誰、如何開始", "適合已有網站、想改善買家問題可見度，又不想購買「保證 AI 引用」的香港中小企業。先核對／ai-consulting 服務範圍。免費 30 分鐘診斷用 bookme；需要書面診斷再考慮 Snapshot，要規劃 30／60／90 日再考慮 Discovery。", "SEO 著重搜尋可見度；AEO 常指易於回答的內容；GEO 常指生成式回答中的可見度。這些名稱不是認證。主要答案應出現在 HTML 正文。Google 說明 AI 功能沒有額外技術要求。"),
+        section("這篇給誰、如何開始", "適合已有網站、想改善買家問題可見度，又不想購買「保證 AI 引用」的香港中小企業。先核對／ai-consulting 服務範圍。服務諮詢用 bookme；需要書面診斷再考慮 Snapshot，要規劃 30／60／90 日再考慮 Discovery。", "SEO 著重搜尋可見度；AEO 常指易於回答的內容；GEO 常指生成式回答中的可見度。這些名稱不是認證。主要答案應出現在 HTML 正文。Google 說明 AI 功能沒有額外技術要求。"),
         section("建立可重複的量度表", "以 Search Console 記錄目標頁面、查詢、日期區間、曝光與點擊，再以網站分析追蹤有意義的查詢或預約。Google AI 功能流量包含於 Web 搜尋報表，不能把全部增長都歸因於 AI。", "用固定的一組代表性問題抽查 AI，記下日期、平台、地區、登入狀態、回答和可點擊來源。出現一次或沒有出現只是觀察。"),
         section("FAQ、引用承諾與如何聯絡", "截至修訂時，Google 文件更新指出 FAQ 複合式搜尋結果自 2026 年 5 月 7 日停止出現。有用的 FAQ 仍可保留，但不能再將 FAQ rich results 作為服務承諾。", "驗收應列出正文修訂、來源核對、索引檢查與量度紀錄。想討論一條真實流程，前往 bookme；要對照顧問範圍，見／ai-consulting。"),
       ],
       limitations: "平台規則可能改變，私隱設定、追蹤缺漏及抽樣偏差會影響量度。本文引用所列 Google 官方文件，不能推定其他 AI 平台有相同規則或報表。",
       faqs: [
         { question: "加入 schema 就能取得 AI 引用嗎？", answer: "不能保證。只標示頁面上真實可見的內容；平台仍自行決定索引、展示與引用。" },
-        { question: "GEO 顧問要如何開始？", answer: "帶網站與三至五條買家問題，先做免費 30 分鐘診斷（bookme）。需要書面診斷再 Snapshot；需要 30／60／90 日計畫再 Discovery。" },
+        { question: "GEO 顧問要如何開始？", answer: "帶網站與三至五條買家問題，先做服務諮詢（bookme）。需要書面診斷再 Snapshot；需要 30／60／90 日計畫再 Discovery。" },
         { question: "可以保證出現在 AI 回答嗎？", answer: "不可以。顧問交付是內容、量度與流程邊界，不是排名或引用保證。" },
       ],
     },
@@ -489,14 +489,14 @@ export const WORKFLOW_BLOG_POSTS: WorkflowBlogPost[] = [
       directAnswer: "If you are a Hong Kong team of 3–30 looking for an AI consultant on GEO/AEO/SEO, you can measure indexing, impressions, clicks and logged AI samples—not rankings or citations. Align service pages and author evidence, then choose Snapshot or Discovery. Start on bookme or /ai-consulting. Neither llms.txt nor schema is a citation ticket.",
       keyTakeaways: ["Make crawlable, evidenced main content before talking GEO.", "Log date, prompt, region and sources when sampling AI answers.", "Next step is Snapshot/Discovery or bookme—not a ranking promise."],
       sections: [
-        section("Who this is for, and how to start", "This fits Hong Kong SMEs that already have a site, want clearer answers to buyer questions, and will not buy a “guaranteed AI citation” pitch. Review /ai-consulting: one workflow, an owner, a measurable baseline. Use bookme for a free 30-minute conversation; Snapshot for written diagnosis; Discovery for a 30/60/90-day plan.", "SEO concerns search visibility. AEO commonly describes answer-oriented content; GEO commonly describes visibility in generated answers. These labels are not certifications. Put answers, boundaries, author and sources in the HTML body. Google says its AI features need no special AI files or schema."),
+        section("Who this is for, and how to start", "This fits Hong Kong SMEs that already have a site, want clearer answers to buyer questions, and will not buy a “guaranteed AI citation” pitch. Review /ai-consulting: one workflow, an owner, a measurable baseline. Use bookme for a consultation; Snapshot for written diagnosis; Discovery for a 30/60/90-day plan.", "SEO concerns search visibility. AEO commonly describes answer-oriented content; GEO commonly describes visibility in generated answers. These labels are not certifications. Put answers, boundaries, author and sources in the HTML body. Google says its AI features need no special AI files or schema."),
         section("Keep a repeatable measurement sheet", "Record target pages, queries, date ranges, impressions and clicks in Search Console. Use site analytics for meaningful enquiries or bookings. Google AI-feature traffic is included in the Web search report; do not attribute all report growth to AI. Log content changes, campaigns and seasonality.", "Sample a fixed set of representative questions and record date, platform, region, login state, answer and clickable sources. One appearance or absence is only an observation."),
         section("FAQ promises and how to contact", "At revision, Google's documentation updates state that FAQ rich results stopped appearing from May 7, 2026. Keep useful FAQs for readers; do not sell FAQ rich-result appearance. llms.txt and schema can describe a real page but neither guarantees citations, rankings or traffic.", "Define acceptance around content revisions, source checks, indexing checks and measurement records. Bring one real workflow via bookme; compare consulting scope on /ai-consulting."),
       ],
       limitations: "Search and AI platform rules change. Privacy settings, tracking gaps and sampling bias affect measurement. The linked official Google guidance does not establish identical reporting or rules for other AI platforms.",
       faqs: [
         { question: "Will adding schema earn an AI citation?", answer: "There is no such guarantee. Mark up truthful visible content; platforms still decide indexing, display and citation." },
-        { question: "How do we start GEO work with a consultant?", answer: "Bring the site and three to five buyer questions to a free 30-minute conversation on bookme. Use Snapshot for written diagnosis; Discovery for a 30/60/90-day plan." },
+        { question: "How do we start GEO work with a consultant?", answer: "Bring the site and three to five buyer questions to a consultation on bookme. Use Snapshot for written diagnosis; Discovery for a 30/60/90-day plan." },
         { question: "Can you guarantee appearance in AI answers?", answer: "No. Consulting delivers content, measurement and workflow boundaries—not ranking or citation guarantees." },
       ],
     },

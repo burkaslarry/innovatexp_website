@@ -6,6 +6,7 @@ import { localeAlternates } from "@/lib/alternate-metadata";
 import { isValidLocale, type AppLocale } from "@/lib/i18n-routing";
 import { getFAQPageSchema, getOrganizationSchema } from "@/lib/schema";
 import { getSiteUrl } from "@/lib/site-url";
+import { SalesEnablement } from "@/components/SalesEnablement";
 
 const PATH = "/sme-ai-workflow";
 
@@ -31,7 +32,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Agilizing 可唔可以當承諾？", answer: "10 日縮至 3 小時 係該中心業主確認結果，唔係你嘅預測。" },
       { question: "點樣先唔會買咗冇人用？", answer: "上線前寫低邊個每日打開、邊個改錯、邊個先可以發送。少一行就容易停喺創辦人部機。" },
     ],
-    cta: "預約 1 小時業務聽診",
+    cta: "預約 服務諮詢",
   },
   "zh-tw": {
     h1: "香港中小企 AI 自動化",
@@ -45,7 +46,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Agilizing 可以當成承諾嗎？", answer: "10 日縮至 3 小時 是該中心業主確認的結果，不是您的預測。" },
       { question: "如何避免買了沒人用？", answer: "上線前寫下誰每天打開、誰改正、誰可以發送。" },
     ],
-    cta: "預約 1 小時業務診斷",
+    cta: "預約 服務諮詢",
   },
   en: {
     h1: "AI-powered business process automation for Hong Kong SMEs",
@@ -59,7 +60,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Is the Agilizing figure a promise?", answer: "Ten days to three hours is verified for that centre. It is not your forecast." },
       { question: "How do we avoid shelfware?", answer: "Before launch, name who opens it daily, who corrects errors, and who may send. A Free Process Assessment conversation can decide whether the paid Snapshot is useful." },
     ],
-    cta: "Book a 1-hour diagnosis",
+    cta: "Book a consultation",
   },
   ja: {
     h1: "香港SME向けAI業務プロセス自動化",
@@ -73,7 +74,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Agilizingの数字は約束ですか？", answer: "そのセンターで確認済みであり、御社の予測ではありません。" },
       { question: "買って使われないのを避けるには？", answer: "誰が毎日開き、誰が直し、誰が送信できるかを先に書きます。" },
     ],
-    cta: "1時間の診断を予約",
+    cta: "相談を予約",
   },
   de: {
     h1: "KI-gestützte Prozessautomatisierung für Hongkonger KMU",
@@ -87,7 +88,7 @@ const COPY: Record<AppLocale, Copy> = {
       { question: "Ist die Agilizing-Zahl ein Versprechen?", answer: "Belegt für dieses Zentrum, nicht Ihre Prognose." },
       { question: "Wie vermeiden wir ungenutzte Software?", answer: "Vor dem Start benennen: wer öffnet, wer korrigiert, wer senden darf." },
     ],
-    cta: "Einstündige Diagnose buchen",
+    cta: "Beratung buchen",
   },
 };
 
@@ -146,6 +147,9 @@ export default async function SmeAiWorkflowPage({
             </li>
           ))}
         </ol>
+      </EditorialSection>
+      <EditorialSection title="Sales Funnel・FAQ Design・Chatbot・GEO">
+        <SalesEnablement locale={loc} />
       </EditorialSection>
       <EditorialSection title="FAQ">
         <dl className="divide-y divide-[color:var(--border-light)] border-y border-[color:var(--border-light)]">

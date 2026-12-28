@@ -76,7 +76,7 @@ const zh: FitnessXpPageCopy = {
   howTitle: "點樣開始",
   howSteps: [
     {
-      name: "30 分鐘業務聽診",
+      name: "服務諮詢",
       text: "對齊你而家點排堂、點記出席、點跟續堂，找出最痛嘅一條流程。",
     },
     {
@@ -108,11 +108,11 @@ const zh: FitnessXpPageCopy = {
     {
       question: "點樣引薦？",
       answer:
-        "轉介培訓／補習／Fitness／Yoga／Pilates／興趣班負責人，或叫對方預約 30 分鐘業務聽診：https://www.innovatexp.co/zh-hk/bookme",
+        "轉介培訓／補習／Fitness／Yoga／Pilates／興趣班負責人，或叫對方預約 服務諮詢：https://www.innovatexp.co/zh-hk/bookme",
     },
   ],
   ctaTitle: "下一步",
-  ctaBody: "預約 30 分鐘業務聽診，釐清你中心最痛嘅課堂流程，再決定 FitnessXP 定其他工具。",
+  ctaBody: "預約 服務諮詢，釐清你中心最痛嘅課堂流程，再決定 FitnessXP 定其他工具。",
   bookCta: "預約業務聽診",
   consultingCta: "AI／流程顧問",
   homeCta: "返回首頁",
@@ -167,7 +167,7 @@ const en: FitnessXpPageCopy = {
   howTitle: "How we start",
   howSteps: [
     {
-      name: "30-minute business diagnosis",
+      name: "consultation",
       text: "Map how you schedule classes, track attendance, and chase renewals—find the painful workflow.",
     },
     {
@@ -199,12 +199,12 @@ const en: FitnessXpPageCopy = {
     {
       question: "How do I refer someone?",
       answer:
-        "Introduce training / tutoring / fitness / yoga / pilates / hobby-class operators, or have them book a 30-minute diagnosis at https://www.innovatexp.co/en/bookme",
+        "Introduce training / tutoring / fitness / yoga / pilates / hobby-class operators, or have them book a consultation at https://www.innovatexp.co/en/bookme",
     },
   ],
   ctaTitle: "Next step",
   ctaBody:
-    "Book a 30-minute business diagnosis to clarify your most painful class workflow—then decide on FitnessXP or another tool.",
+    "Book a consultation to clarify your most painful class workflow—then decide on FitnessXP or another tool.",
   bookCta: "Book a diagnosis",
   consultingCta: "AI / workflow consulting",
   homeCta: "Back to home",
